@@ -5,7 +5,7 @@ const blocked = new Set(['__proto__', 'constructor', 'prototype']);
  *
  * Each key is split on dots and every segment becomes one level of nesting.
  * Values are placed as-is: an object supplied as a value is never merged into
- * or mutated. This reverses `flattenObject` from `@x-mori/flatten-object`.
+ * or mutated. This reverses `flattenObject` from `@morimelon/flatten-object`.
  *
  * The input is rejected, without partial output, when a path has an empty
  * segment (`'a..b'`, `'.a'`), uses `__proto__`, `constructor`, or `prototype`,

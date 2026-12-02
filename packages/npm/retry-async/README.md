@@ -1,9 +1,9 @@
-# @x-mori/retry-async
+# @morimelon/retry-async
 
 Retry a failing async operation with exponential backoff and a fixed attempt limit.
 
 ```js
-import { retryAsync } from '@x-mori/retry-async';
+import { retryAsync } from '@morimelon/retry-async';
 
 const data = await retryAsync(() => fetchJson('https://api.example.com/items'), {
   attempts: 4,  // up to 4 calls in total
@@ -13,17 +13,17 @@ const data = await retryAsync(() => fetchJson('https://api.example.com/items'), 
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/retry-async
+npm install @morimelon/retry-async
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

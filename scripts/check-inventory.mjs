@@ -16,7 +16,7 @@ for (const registry of registries) {
     if (registry === 'npm') {
       const manifest = JSON.parse(readFileSync(join(dir, 'package.json')));
       name = manifest.name;
-      if (name !== `@x-mori/${folder}` || !existsSync(join(dir, 'src', 'index.js'))) throw new Error(`Invalid npm package: ${dir}`);
+      if (name !== `@morimelon/${folder}` || !existsSync(join(dir, 'src', 'index.js'))) throw new Error(`Invalid npm package: ${dir}`);
     }
     if (registry === 'maven') {
       const xml = readFileSync(join(dir, 'pom.xml'), 'utf8');

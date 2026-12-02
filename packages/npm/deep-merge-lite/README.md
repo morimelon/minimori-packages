@@ -1,9 +1,9 @@
-# @x-mori/deep-merge-lite
+# @morimelon/deep-merge-lite
 
 Merge two plain objects deeply into a new object, without changing either input and without prototype pollution. Useful for layering configuration: defaults, then environment settings, then user overrides.
 
 ```js
-import { deepMergeLite } from '@x-mori/deep-merge-lite';
+import { deepMergeLite } from '@morimelon/deep-merge-lite';
 
 const defaults = { db: { host: 'localhost', port: 5432 }, tags: ['a'] };
 const config = deepMergeLite(defaults, { db: { host: 'db.internal' }, tags: ['b'] });
@@ -12,17 +12,17 @@ const config = deepMergeLite(defaults, { db: { host: 'db.internal' }, tags: ['b'
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/deep-merge-lite
+npm install @morimelon/deep-merge-lite
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

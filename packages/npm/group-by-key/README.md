@@ -1,9 +1,9 @@
-# @x-mori/group-by-key
+# @morimelon/group-by-key
 
 Group array items into a `Map` by a property or computed key. Keys keep their type, so numbers, objects, and symbols work as group keys.
 
 ```js
-import { groupByKey } from '@x-mori/group-by-key';
+import { groupByKey } from '@morimelon/group-by-key';
 
 const orders = [{ id: 1, status: 'paid' }, { id: 2, status: 'open' }, { id: 3, status: 'paid' }];
 const byStatus = groupByKey(orders, 'status');
@@ -12,17 +12,17 @@ byStatus.get('paid'); // [{ id: 1, status: 'paid' }, { id: 3, status: 'paid' }]
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/group-by-key
+npm install @morimelon/group-by-key
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

@@ -1,5 +1,5 @@
 {
-  "name": "@x-mori/timeout-promise",
+  "name": "@morimelon/timeout-promise",
   "version": "1.1.0",
   "description": "Set a deadline for a promise result.",
   "type": "module",
@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/x-mori/minimori-packages.git",
+    "url": "git+https://github.com/morimelon/minimori-packages.git",
     "directory": "packages/npm/timeout-promise"
   },
   "license": "MIT",
@@ -28,8 +28,8 @@
     "registry": "https://npm.pkg.github.com"
   },
   "types": "./src/index.d.ts",
-  "homepage": "https://github.com/x-mori/minimori-packages/tree/main/packages/npm/timeout-promise#readme",
+  "homepage": "https://github.com/morimelon/minimori-packages/tree/main/packages/npm/timeout-promise#readme",
   "bugs": {
-    "url": "https://github.com/x-mori/minimori-packages/issues"
+    "url": "https://github.com/morimelon/minimori-packages/issues"
   }
 }

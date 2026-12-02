@@ -8,7 +8,7 @@ class PackageTest < Minitest::Test
   end
 
   def test_raises_for_missing_gems
-    assert_raises(Gem::LoadError) { XMori::PackageVersion.of('x-mori-no-such-gem') }
+    assert_raises(Gem::LoadError) { XMori::PackageVersion.of('morimelon-no-such-gem') }
   end
 
   def test_rejects_invalid_names

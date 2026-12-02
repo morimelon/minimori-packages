@@ -7,8 +7,8 @@ module XMori
   #
   # @example
   #   require 'x_mori/git_repo_info'
-  #   XMori::GitRepoInfo.parse('git@github.com:x-mori/minimori-packages.git')
-  #   # => { owner: "x-mori", repo: "minimori-packages" }
+  #   XMori::GitRepoInfo.parse('git@github.com:morimelon/minimori-packages.git')
+  #   # => { owner: "morimelon", repo: "minimori-packages" }
   #
   #   remote = `git remote get-url origin`.strip
   #   info = XMori::GitRepoInfo.parse(remote)

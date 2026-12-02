@@ -2,18 +2,18 @@ require 'minitest/autorun'
 require 'x_mori/git_repo_info'
 
 class PackageTest < Minitest::Test
-  EXPECTED = { owner: 'x-mori', repo: 'minimori-packages' }.freeze
+  EXPECTED = { owner: 'morimelon', repo: 'minimori-packages' }.freeze
 
   def test_parses_every_github_remote_form
     [
-      'git@github.com:x-mori/minimori-packages.git',
-      'git@github.com:x-mori/minimori-packages',
-      'https://github.com/x-mori/minimori-packages',
-      'https://github.com/x-mori/minimori-packages.git',
-      'https://github.com/x-mori/minimori-packages/',
-      'HTTPS://GitHub.com/x-mori/minimori-packages',
-      'ssh://git@github.com/x-mori/minimori-packages.git',
-      'git://github.com/x-mori/minimori-packages.git'
+      'git@github.com:morimelon/minimori-packages.git',
+      'git@github.com:morimelon/minimori-packages',
+      'https://github.com/morimelon/minimori-packages',
+      'https://github.com/morimelon/minimori-packages.git',
+      'https://github.com/morimelon/minimori-packages/',
+      'HTTPS://GitHub.com/morimelon/minimori-packages',
+      'ssh://git@github.com/morimelon/minimori-packages.git',
+      'git://github.com/morimelon/minimori-packages.git'
     ].each { |remote| assert_equal EXPECTED, XMori::GitRepoInfo.parse(remote), remote }
   end
 

@@ -5,10 +5,10 @@ gem "ruby-lsp", "= 0.26.11", require: false
 gem "rbs", "= 3.4.0", require: false
 gem "minitest", require: false
 
-gem "x-mori-console-prefix", path: "packages/rubygems/x-mori-console-prefix"
-gem "x-mori-git-repo-info", path: "packages/rubygems/x-mori-git-repo-info"
-gem "x-mori-once-async", path: "packages/rubygems/x-mori-once-async"
-gem "x-mori-package-version", path: "packages/rubygems/x-mori-package-version"
-gem "x-mori-port-check", path: "packages/rubygems/x-mori-port-check"
-gem "x-mori-redact-secrets", path: "packages/rubygems/x-mori-redact-secrets"
+gem "morimelon-console-prefix", path: "packages/rubygems/morimelon-console-prefix"
+gem "morimelon-git-repo-info", path: "packages/rubygems/morimelon-git-repo-info"
+gem "morimelon-once-async", path: "packages/rubygems/morimelon-once-async"
+gem "morimelon-package-version", path: "packages/rubygems/morimelon-package-version"
+gem "morimelon-port-check", path: "packages/rubygems/morimelon-port-check"
+gem "morimelon-redact-secrets", path: "packages/rubygems/morimelon-redact-secrets"
 gem "xmori-copy-to-clipboard-cli", path: "packages/rubygems/xmori-copy-to-clipboard-cli"

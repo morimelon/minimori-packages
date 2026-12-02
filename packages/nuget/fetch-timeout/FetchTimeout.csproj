@@ -2,9 +2,9 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageId>XMori.FetchTimeout</PackageId><Version>1.1.0</Version>
-    <Description>Apply a timeout to an HTTP GET request.</Description><Authors>x-mori</Authors>
+    <Description>Apply a timeout to an HTTP GET request.</Description><Authors>morimelon</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageProjectUrl>https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/fetch-timeout</PackageProjectUrl><RepositoryUrl>https://github.com/x-mori/minimori-packages</RepositoryUrl><RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-timeout</PackageProjectUrl><RepositoryUrl>https://github.com/morimelon/minimori-packages</RepositoryUrl><RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup><None Include="README.md" Pack="true" PackagePath="/" /></ItemGroup>
 </Project>

@@ -17,7 +17,7 @@ Targets .NET 8; no dependencies beyond the framework.
 The package is published to GitHub Packages, which requires authentication even for public packages. Add the feed once with a token that has the `read:packages` scope, then add the package:
 
 ```sh
-dotnet nuget add source "https://nuget.pkg.github.com/x-mori/index.json" --name github-x-mori --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
+dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
 dotnet add package XMori.IsPrivateIp --version 1.1.0
 ```
 

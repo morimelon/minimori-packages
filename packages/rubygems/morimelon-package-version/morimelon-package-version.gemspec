@@ -1,0 +1,15 @@
+Gem::Specification.new do |spec|
+  spec.name = 'morimelon-package-version'
+  spec.version = '1.1.0'
+  spec.summary = 'Read an installed Ruby gem version.'
+  spec.description = spec.summary + ' This gem targets Ruby 3.1 or newer and has no runtime dependencies.'
+  spec.authors = ['morimelon']
+  spec.homepage = 'https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-package-version'
+  spec.license = 'MIT'
+  spec.required_ruby_version = '>= 3.1'
+  spec.files = Dir['lib/**/*.rb', 'bin/*', 'README.md']
+  spec.require_paths = ['lib']
+  spec.metadata = { 'github_repo' => 'ssh://github.com/morimelon/minimori-packages', 'documentation_uri' => 'https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-package-version#readme', 'source_uri' => 'https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-package-version' }
+  spec.bindir = 'bin'
+  spec.executables = ['xmori-copy'] if spec.name == 'xmori-copy-to-clipboard-cli'
+end

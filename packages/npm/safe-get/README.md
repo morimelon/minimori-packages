@@ -1,9 +1,9 @@
-# @x-mori/safe-get
+# @morimelon/safe-get
 
 Read a deeply nested property with a dot path and a fallback, without throwing when a parent is missing and without ever reading from the prototype chain.
 
 ```js
-import { safeGet } from '@x-mori/safe-get';
+import { safeGet } from '@morimelon/safe-get';
 
 const config = { db: { port: 0, hosts: ['a', 'b'] } };
 safeGet(config, 'db.port', 5432);   // 0  (present, so the fallback is not used)
@@ -13,17 +13,17 @@ safeGet(config, 'cache.ttl', 60);   // 60
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/safe-get
+npm install @morimelon/safe-get
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

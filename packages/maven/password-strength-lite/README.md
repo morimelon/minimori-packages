@@ -21,8 +21,8 @@ The package is published to GitHub Packages. Add the repository and dependency t
 ```xml
 <repositories>
   <repository>
-    <id>github-x-mori</id>
-    <url>https://maven.pkg.github.com/x-mori/minimori-packages</url>
+    <id>github-morimelon</id>
+    <url>https://maven.pkg.github.com/morimelon/minimori-packages</url>
   </repository>
 </repositories>
 
@@ -41,7 +41,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 <settings>
   <servers>
     <server>
-      <id>github-x-mori</id>
+      <id>github-morimelon</id>
       <username>YOUR_GITHUB_USERNAME</username>
       <password>${env.GITHUB_TOKEN}</password>
     </server>
@@ -49,7 +49,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/x-mori/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:password-strength-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:password-strength-lite:1.1.0")`.
 
 ## API
 

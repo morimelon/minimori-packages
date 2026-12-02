@@ -1,26 +1,26 @@
-# @x-mori/timeout-promise
+# @morimelon/timeout-promise
 
 Reject a promise that takes too long, with your own error message.
 
 ```js
-import { timeoutPromise } from '@x-mori/timeout-promise';
+import { timeoutPromise } from '@morimelon/timeout-promise';
 
 const rows = await timeoutPromise(db.query(sql), 2_000, 'Database query took longer than 2 s');
 ```
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/timeout-promise
+npm install @morimelon/timeout-promise
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

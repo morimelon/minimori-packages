@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const owner = 'x-mori';
+const owner = 'morimelon';
 const expected = {
   npm: readdirSync('packages/npm').map(folder => JSON.parse(readFileSync(join('packages/npm', folder, 'package.json'))).name.split('/')[1]),
   maven: readdirSync('packages/maven').map(folder => `io.github.xmori.${folder}`),

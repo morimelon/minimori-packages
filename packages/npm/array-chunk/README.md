@@ -1,26 +1,26 @@
-# @x-mori/array-chunk
+# @morimelon/array-chunk
 
 Split an array into consecutive chunks of a fixed maximum size — for batching API calls, database inserts, or paging through results.
 
 ```js
-import { arrayChunk } from '@x-mori/array-chunk';
+import { arrayChunk } from '@morimelon/array-chunk';
 
 arrayChunk([1, 2, 3, 4, 5], 2); // [[1, 2], [3, 4], [5]]
 ```
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/array-chunk
+npm install @morimelon/array-chunk
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.
@@ -28,7 +28,7 @@ Requires Node.js 20 or newer. The package is an ES module with TypeScript types 
 ## Usage
 
 ```js
-import { arrayChunk } from '@x-mori/array-chunk';
+import { arrayChunk } from '@morimelon/array-chunk';
 
 // Insert rows 500 at a time.
 for (const batch of arrayChunk(rows, 500)) {

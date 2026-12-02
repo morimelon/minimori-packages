@@ -1,4 +1,4 @@
-# x-mori-port-check
+# morimelon-port-check
 
 Check whether a local TCP port is free, and find the next free port in a range — for development servers, test setups, and CLI tools.
 
@@ -16,15 +16,15 @@ Requires Ruby 3.1 or newer; no runtime dependencies.
 The gem is published to GitHub Packages, which requires authentication even for public packages. Add it to your `Gemfile`:
 
 ```ruby
-source 'https://rubygems.pkg.github.com/x-mori' do
-  gem 'x-mori-port-check', '~> 1.1'
+source 'https://rubygems.pkg.github.com/morimelon' do
+  gem 'morimelon-port-check', '~> 1.1'
 end
 ```
 
 Then give Bundler a token with the `read:packages` scope, and install:
 
 ```sh
-bundle config set --global https://rubygems.pkg.github.com/x-mori YOUR_GITHUB_USERNAME:YOUR_TOKEN
+bundle config set --global https://rubygems.pkg.github.com/morimelon YOUR_GITHUB_USERNAME:YOUR_TOKEN
 bundle install
 ```
 

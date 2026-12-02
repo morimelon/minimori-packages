@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: '22'
           registry-url: https://npm.pkg.github.com
-          scope: '@x-mori'
+          scope: '@morimelon'
       - uses: pnpm/action-setup@v4
         with:
           version: 11.5.1
@@ -66,7 +66,7 @@ jobs:
         with:
           dotnet-version: '8.0.x'
       - run: dotnet run --project tests/nuget-smoke/NugetSmoke.csproj -c Release
-      - run: dotnet nuget add source "https://nuget.pkg.github.com/x-mori/index.json" --name github --username "$GITHUB_ACTOR" --password "$GITHUB_TOKEN" --store-password-in-clear-text
+      - run: dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github --username "$GITHUB_ACTOR" --password "$GITHUB_TOKEN" --store-password-in-clear-text
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: for project in packages/nuget/*/*.csproj; do dotnet pack "$project" -c Release -o "$RUNNER_TEMP/nupkg"; done
@@ -87,4 +87,4 @@ jobs:
           mkdir -p "$HOME/.gem" && printf ':github: Bearer %s\n' "$GITHUB_TOKEN" > "$HOME/.gem/credentials" && chmod 600 "$HOME/.gem/credentials"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: for archive in packages/rubygems/*/*.gem; do gem push --key github --host https://rubygems.pkg.github.com/x-mori "$archive"; done
+      - run: for archive in packages/rubygems/*/*.gem; do gem push --key github --host https://rubygems.pkg.github.com/morimelon "$archive"; done

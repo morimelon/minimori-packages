@@ -1,29 +1,29 @@
-# @x-mori/object-omit
+# @morimelon/object-omit
 
 Copy an object without some of its keys — for stripping passwords, internal fields, or database IDs before sending data to a client or a log.
 
 ```js
-import { objectOmit } from '@x-mori/object-omit';
+import { objectOmit } from '@morimelon/object-omit';
 
 const user = { id: 7, name: 'Ada', passwordHash: '…' };
 objectOmit(user, ['passwordHash']); // { id: 7, name: 'Ada' }
 ```
 
-The opposite of [`@x-mori/object-pick`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/object-pick).
+The opposite of [`@morimelon/object-pick`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/object-pick).
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/object-omit
+npm install @morimelon/object-omit
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

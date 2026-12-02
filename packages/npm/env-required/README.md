@@ -1,9 +1,9 @@
-# @x-mori/env-required
+# @morimelon/env-required
 
 Read required environment variables at startup and fail once with a clear message listing **every** missing name.
 
 ```js
-import { envRequired } from '@x-mori/env-required';
+import { envRequired } from '@morimelon/env-required';
 
 const { DATABASE_URL, API_KEY } = envRequired(['DATABASE_URL', 'API_KEY']);
 // If both are unset:
@@ -12,17 +12,17 @@ const { DATABASE_URL, API_KEY } = envRequired(['DATABASE_URL', 'API_KEY']);
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/env-required
+npm install @morimelon/env-required
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

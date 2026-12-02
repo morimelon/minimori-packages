@@ -1,26 +1,26 @@
-# @x-mori/string-truncate-smart
+# @morimelon/string-truncate-smart
 
 Shorten text to a maximum length at a word boundary, adding an ellipsis — for previews, table cells, and notification titles.
 
 ```js
-import { stringTruncateSmart } from '@x-mori/string-truncate-smart';
+import { stringTruncateSmart } from '@morimelon/string-truncate-smart';
 
 stringTruncateSmart('The quick brown fox', 12); // 'The quick…'
 ```
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/string-truncate-smart
+npm install @morimelon/string-truncate-smart
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

@@ -1,9 +1,9 @@
-# @x-mori/deep-freeze
+# @morimelon/deep-freeze
 
 Recursively freeze an object and everything inside it, so configuration and shared state cannot be changed by accident.
 
 ```js
-import { deepFreeze } from '@x-mori/deep-freeze';
+import { deepFreeze } from '@morimelon/deep-freeze';
 
 const config = deepFreeze({ db: { host: 'localhost' }, features: ['search'] });
 config.db.host = 'prod';       // ignored (throws a TypeError in strict mode and ES modules)
@@ -12,17 +12,17 @@ config.features.push('beta');  // TypeError: Cannot add property 1, object is no
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/deep-freeze
+npm install @morimelon/deep-freeze
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

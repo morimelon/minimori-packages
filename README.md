@@ -13,77 +13,77 @@ Small, dependency-free developer utilities for four ecosystems, each published s
 
 ## Package index
 
-### npm — `@x-mori/*`
+### npm — `@morimelon/*`
 
 | Package | What it does |
 | --- | --- |
-| [`@x-mori/array-chunk`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/array-chunk#readme) | Split an array into chunks of a fixed size. |
-| [`@x-mori/array-unique-by`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/array-unique-by#readme) | Remove duplicates by a property or computed key. |
-| [`@x-mori/deep-freeze`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/deep-freeze#readme) | Recursively freeze an object in place. |
-| [`@x-mori/deep-merge-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/deep-merge-lite#readme) | Deep-merge two plain objects without mutation or prototype pollution. |
-| [`@x-mori/env-required`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/env-required#readme) | Read required environment variables and report every missing one. |
-| [`@x-mori/flatten-object`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/flatten-object#readme) | Turn nested objects into dot-path keys. |
-| [`@x-mori/group-by-key`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/group-by-key#readme) | Group array items into a `Map` by key. |
-| [`@x-mori/object-omit`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/object-omit#readme) | Copy an object without some keys. |
-| [`@x-mori/object-pick`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/object-pick#readme) | Copy only selected keys of an object. |
-| [`@x-mori/remove-empty-values`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/remove-empty-values#readme) | Drop `null`, `undefined`, and optionally `''` values. |
-| [`@x-mori/retry-async`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/retry-async#readme) | Retry an async operation with exponential backoff. |
-| [`@x-mori/safe-get`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/safe-get#readme) | Read a nested property by path with a fallback. |
-| [`@x-mori/safe-json-parse`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/safe-json-parse#readme) | Parse JSON into `{ data, error }` without throwing. |
-| [`@x-mori/sleep-promise`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/sleep-promise#readme) | Awaitable, cancellable delay. |
-| [`@x-mori/slugify-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/slugify-lite#readme) | Convert text to a URL slug. |
-| [`@x-mori/string-truncate-smart`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/string-truncate-smart#readme) | Shorten text at a word boundary with an ellipsis. |
-| [`@x-mori/timeout-promise`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/timeout-promise#readme) | Reject a promise that takes too long. |
-| [`@x-mori/unflatten-object`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/unflatten-object#readme) | Expand dot-path keys into nested objects. |
+| [`@morimelon/array-chunk`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/array-chunk#readme) | Split an array into chunks of a fixed size. |
+| [`@morimelon/array-unique-by`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/array-unique-by#readme) | Remove duplicates by a property or computed key. |
+| [`@morimelon/deep-freeze`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/deep-freeze#readme) | Recursively freeze an object in place. |
+| [`@morimelon/deep-merge-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/deep-merge-lite#readme) | Deep-merge two plain objects without mutation or prototype pollution. |
+| [`@morimelon/env-required`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/env-required#readme) | Read required environment variables and report every missing one. |
+| [`@morimelon/flatten-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/flatten-object#readme) | Turn nested objects into dot-path keys. |
+| [`@morimelon/group-by-key`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/group-by-key#readme) | Group array items into a `Map` by key. |
+| [`@morimelon/object-omit`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/object-omit#readme) | Copy an object without some keys. |
+| [`@morimelon/object-pick`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/object-pick#readme) | Copy only selected keys of an object. |
+| [`@morimelon/remove-empty-values`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/remove-empty-values#readme) | Drop `null`, `undefined`, and optionally `''` values. |
+| [`@morimelon/retry-async`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/retry-async#readme) | Retry an async operation with exponential backoff. |
+| [`@morimelon/safe-get`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/safe-get#readme) | Read a nested property by path with a fallback. |
+| [`@morimelon/safe-json-parse`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/safe-json-parse#readme) | Parse JSON into `{ data, error }` without throwing. |
+| [`@morimelon/sleep-promise`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/sleep-promise#readme) | Awaitable, cancellable delay. |
+| [`@morimelon/slugify-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/slugify-lite#readme) | Convert text to a URL slug. |
+| [`@morimelon/string-truncate-smart`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/string-truncate-smart#readme) | Shorten text at a word boundary with an ellipsis. |
+| [`@morimelon/timeout-promise`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/timeout-promise#readme) | Reject a promise that takes too long. |
+| [`@morimelon/unflatten-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/unflatten-object#readme) | Expand dot-path keys into nested objects. |
 
 ### Maven — `io.github.xmori:*`
 
 | Artifact | What it does |
 | --- | --- |
-| [`age-from-date`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/age-from-date#readme) | Age in completed years from a birth date. |
-| [`business-days`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/business-days#readme) | Count weekdays in a date range. |
-| [`date-range`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/date-range#readme) | Generate dates by day, week, or month. |
-| [`email-normalizer`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/email-normalizer#readme) | Trim an email address and lowercase its domain. |
-| [`human-duration`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/human-duration#readme) | Format milliseconds as `1d 2h 5m`. |
-| [`human-file-size`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/human-file-size#readme) | Format bytes as `1.5 MB` or `1.5 MiB`. |
-| [`initials-from-name`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/initials-from-name#readme) | Initials from a person's name. |
-| [`join-url`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/join-url#readme) | Append path segments to a URL with single slashes. |
-| [`mask-string`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/mask-string#readme) | Hide all but the last characters of a string. |
-| [`otp-generator-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/otp-generator-lite#readme) | RFC 6238 TOTP codes for authenticator apps. |
-| [`password-strength-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/password-strength-lite#readme) | Simple password score and advice. |
-| [`query-string-object`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/query-string-object#readme) | Parse and build query strings with repeated keys. |
-| [`random-id-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/random-id-lite#readme) | Random, readable IDs without look-alike characters. |
-| [`random-string-secure`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/random-string-secure#readme) | Random strings from a custom alphabet. |
-| [`relative-time-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/relative-time-lite#readme) | `5 minutes ago` / `in 2 days` text. |
-| [`secure-pin`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/secure-pin#readme) | Random numeric PINs and verification codes. |
-| [`strip-tracking-params`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/strip-tracking-params#readme) | Remove `utm_*`, `fbclid`, and similar parameters. |
-| [`url-normalizer-lite`](https://github.com/x-mori/minimori-packages/tree/main/packages/maven/url-normalizer-lite#readme) | Normalize HTTP URLs for comparison. |
+| [`age-from-date`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/age-from-date#readme) | Age in completed years from a birth date. |
+| [`business-days`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/business-days#readme) | Count weekdays in a date range. |
+| [`date-range`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/date-range#readme) | Generate dates by day, week, or month. |
+| [`email-normalizer`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/email-normalizer#readme) | Trim an email address and lowercase its domain. |
+| [`human-duration`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/human-duration#readme) | Format milliseconds as `1d 2h 5m`. |
+| [`human-file-size`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/human-file-size#readme) | Format bytes as `1.5 MB` or `1.5 MiB`. |
+| [`initials-from-name`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/initials-from-name#readme) | Initials from a person's name. |
+| [`join-url`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/join-url#readme) | Append path segments to a URL with single slashes. |
+| [`mask-string`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/mask-string#readme) | Hide all but the last characters of a string. |
+| [`otp-generator-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/otp-generator-lite#readme) | RFC 6238 TOTP codes for authenticator apps. |
+| [`password-strength-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/password-strength-lite#readme) | Simple password score and advice. |
+| [`query-string-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/query-string-object#readme) | Parse and build query strings with repeated keys. |
+| [`random-id-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/random-id-lite#readme) | Random, readable IDs without look-alike characters. |
+| [`random-string-secure`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/random-string-secure#readme) | Random strings from a custom alphabet. |
+| [`relative-time-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/relative-time-lite#readme) | `5 minutes ago` / `in 2 days` text. |
+| [`secure-pin`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/secure-pin#readme) | Random numeric PINs and verification codes. |
+| [`strip-tracking-params`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/strip-tracking-params#readme) | Remove `utm_*`, `fbclid`, and similar parameters. |
+| [`url-normalizer-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/url-normalizer-lite#readme) | Normalize HTTP URLs for comparison. |
 
 ### NuGet — `XMori.*`
 
 | Package | What it does |
 | --- | --- |
-| [`XMori.ApiErrorNormalizer`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/api-error-normalizer#readme) | Convert HTTP and other exceptions to one error record. |
-| [`XMori.AsyncQueueLite`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/async-queue-lite#readme) | Limit how many async operations run at once. |
-| [`XMori.DebouncePromise`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/debounce-promise#readme) | Debounce async calls and share the result. |
-| [`XMori.FetchJsonSafe`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/fetch-json-safe#readme) | JSON GET that returns a result instead of throwing. |
-| [`XMori.FetchRetry`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/fetch-retry#readme) | Retry GET requests on 429, 5xx, and network errors. |
-| [`XMori.FetchTimeout`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/fetch-timeout#readme) | Per-request deadline for GET requests. |
-| [`XMori.IsPrivateIp`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/is-private-ip#readme) | Detect private, loopback, and link-local IP addresses. |
-| [`XMori.MemoizeAsync`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/memoize-async#readme) | Cache async results by key for a fixed time. |
-| [`XMori.RateLimitMemory`](https://github.com/x-mori/minimori-packages/tree/main/packages/nuget/rate-limit-memory#readme) | In-memory fixed-window rate limiter per key. |
+| [`XMori.ApiErrorNormalizer`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/api-error-normalizer#readme) | Convert HTTP and other exceptions to one error record. |
+| [`XMori.AsyncQueueLite`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/async-queue-lite#readme) | Limit how many async operations run at once. |
+| [`XMori.DebouncePromise`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/debounce-promise#readme) | Debounce async calls and share the result. |
+| [`XMori.FetchJsonSafe`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-json-safe#readme) | JSON GET that returns a result instead of throwing. |
+| [`XMori.FetchRetry`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-retry#readme) | Retry GET requests on 429, 5xx, and network errors. |
+| [`XMori.FetchTimeout`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-timeout#readme) | Per-request deadline for GET requests. |
+| [`XMori.IsPrivateIp`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/is-private-ip#readme) | Detect private, loopback, and link-local IP addresses. |
+| [`XMori.MemoizeAsync`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/memoize-async#readme) | Cache async results by key for a fixed time. |
+| [`XMori.RateLimitMemory`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/rate-limit-memory#readme) | In-memory fixed-window rate limiter per key. |
 
 ### RubyGems
 
 | Gem | What it does |
 | --- | --- |
-| [`x-mori-console-prefix`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-console-prefix#readme) | Thread-safe log lines with a timestamp and namespace. |
-| [`x-mori-git-repo-info`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-git-repo-info#readme) | Owner and repository name from a GitHub remote URL. |
-| [`x-mori-once-async`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-once-async#readme) | Run a block once and share the result across threads. |
-| [`x-mori-package-version`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-package-version#readme) | Installed version of a gem. |
-| [`x-mori-port-check`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-port-check#readme) | Check and find free local TCP ports. |
-| [`x-mori-redact-secrets`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/x-mori-redact-secrets#readme) | Hide secrets in nested data before logging. |
-| [`xmori-copy-to-clipboard-cli`](https://github.com/x-mori/minimori-packages/tree/main/packages/rubygems/xmori-copy-to-clipboard-cli#readme) | Copy text to the clipboard, with an `xmori-copy` command. |
+| [`morimelon-console-prefix`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-console-prefix#readme) | Thread-safe log lines with a timestamp and namespace. |
+| [`morimelon-git-repo-info`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-git-repo-info#readme) | Owner and repository name from a GitHub remote URL. |
+| [`morimelon-once-async`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-once-async#readme) | Run a block once and share the result across threads. |
+| [`morimelon-package-version`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-package-version#readme) | Installed version of a gem. |
+| [`morimelon-port-check`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-port-check#readme) | Check and find free local TCP ports. |
+| [`morimelon-redact-secrets`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-redact-secrets#readme) | Hide secrets in nested data before logging. |
+| [`xmori-copy-to-clipboard-cli`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/xmori-copy-to-clipboard-cli#readme) | Copy text to the clipboard, with an `xmori-copy` command. |
 
 ## Use a package
 
@@ -91,10 +91,10 @@ GitHub Packages requires authentication to install packages, including public on
 
 | Registry | Configure once | Then install |
 | --- | --- | --- |
-| npm | `.npmrc`: `@x-mori:registry=https://npm.pkg.github.com` and `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` | `npm install @x-mori/env-required` |
-| Maven | Repository `https://maven.pkg.github.com/x-mori/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.xmori:initials-from-name:1.1.0` |
-| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/x-mori/index.json --name github-x-mori --username USER --password TOKEN` | `dotnet add package XMori.IsPrivateIp --version 1.1.0` |
-| RubyGems | `bundle config set --global https://rubygems.pkg.github.com/x-mori USER:TOKEN` | `source 'https://rubygems.pkg.github.com/x-mori' do gem 'x-mori-port-check' end` |
+| npm | `.npmrc`: `@morimelon:registry=https://npm.pkg.github.com` and `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` | `npm install @morimelon/env-required` |
+| Maven | Repository `https://maven.pkg.github.com/morimelon/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.xmori:initials-from-name:1.1.0` |
+| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/morimelon/index.json --name github-morimelon --username USER --password TOKEN` | `dotnet add package XMori.IsPrivateIp --version 1.1.0` |
+| RubyGems | `bundle config set --global https://rubygems.pkg.github.com/morimelon USER:TOKEN` | `source 'https://rubygems.pkg.github.com/morimelon' do gem 'morimelon-port-check' end` |
 
 GitHub's registry guides: [npm](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry), [Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry), [NuGet](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry), [RubyGems](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry).
 

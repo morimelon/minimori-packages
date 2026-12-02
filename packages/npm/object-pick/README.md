@@ -1,29 +1,29 @@
-# @x-mori/object-pick
+# @morimelon/object-pick
 
 Copy only the keys you list from an object — for building API responses from larger records, or selecting allowed fields from request input.
 
 ```js
-import { objectPick } from '@x-mori/object-pick';
+import { objectPick } from '@morimelon/object-pick';
 
 const user = { id: 7, name: 'Ada', passwordHash: '…' };
 objectPick(user, ['id', 'name']); // { id: 7, name: 'Ada' }
 ```
 
-The opposite of [`@x-mori/object-omit`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/object-omit).
+The opposite of [`@morimelon/object-omit`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/object-omit).
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/object-pick
+npm install @morimelon/object-pick
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

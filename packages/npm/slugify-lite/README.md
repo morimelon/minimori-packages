@@ -1,9 +1,9 @@
-# @x-mori/slugify-lite
+# @morimelon/slugify-lite
 
 Turn text into a lowercase, hyphenated ASCII slug for URLs, file names, and HTML IDs.
 
 ```js
-import { slugifyLite } from '@x-mori/slugify-lite';
+import { slugifyLite } from '@morimelon/slugify-lite';
 
 slugifyLite('  Hello, World!  ');   // 'hello-world'
 slugifyLite('Crème Brûlée & Café'); // 'creme-brulee-cafe'
@@ -11,17 +11,17 @@ slugifyLite('Crème Brûlée & Café'); // 'creme-brulee-cafe'
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/slugify-lite
+npm install @morimelon/slugify-lite
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

@@ -3,7 +3,7 @@
  *
  * Only plain objects (object literals and null-prototype objects) are
  * descended into. Arrays, empty objects, class instances, Dates, and primitives
- * are kept as leaf values. Use `unflattenObject` from `@x-mori/unflatten-object`
+ * are kept as leaf values. Use `unflattenObject` from `@morimelon/unflatten-object`
  * to reverse the result.
  *
  * To keep paths unambiguous and safe to expand again, an empty key, a key that

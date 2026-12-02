@@ -1,29 +1,29 @@
-# @x-mori/flatten-object
+# @morimelon/flatten-object
 
 Turn nested plain objects into a single-level object with dot-path keys — for form libraries, CSV columns, logging fields, or key-value stores.
 
 ```js
-import { flattenObject } from '@x-mori/flatten-object';
+import { flattenObject } from '@morimelon/flatten-object';
 
 flattenObject({ db: { host: 'localhost', port: 5432 }, tags: ['a'], meta: {} });
 // { 'db.host': 'localhost', 'db.port': 5432, tags: ['a'], meta: {} }
 ```
 
-Reverse it with [`@x-mori/unflatten-object`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/unflatten-object).
+Reverse it with [`@morimelon/unflatten-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/unflatten-object).
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/flatten-object
+npm install @morimelon/flatten-object
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

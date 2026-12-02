@@ -1,9 +1,9 @@
-# @x-mori/array-unique-by
+# @morimelon/array-unique-by
 
 Remove duplicates from an array by a property or computed key, keeping the first occurrence of each key.
 
 ```js
-import { arrayUniqueBy } from '@x-mori/array-unique-by';
+import { arrayUniqueBy } from '@morimelon/array-unique-by';
 
 const users = [{ id: 1, name: 'Ada' }, { id: 2, name: 'Lin' }, { id: 1, name: 'Ada L.' }];
 arrayUniqueBy(users, 'id'); // [{ id: 1, name: 'Ada' }, { id: 2, name: 'Lin' }]
@@ -11,17 +11,17 @@ arrayUniqueBy(users, 'id'); // [{ id: 1, name: 'Ada' }, { id: 2, name: 'Lin' }]
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/array-unique-by
+npm install @morimelon/array-unique-by
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.
@@ -29,7 +29,7 @@ Requires Node.js 20 or newer. The package is an ES module with TypeScript types 
 ## Usage
 
 ```js
-import { arrayUniqueBy } from '@x-mori/array-unique-by';
+import { arrayUniqueBy } from '@morimelon/array-unique-by';
 
 // By property name
 arrayUniqueBy(orders, 'customerId');

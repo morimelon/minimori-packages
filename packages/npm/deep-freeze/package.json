@@ -1,5 +1,5 @@
 {
-  "name": "@x-mori/deep-freeze",
+  "name": "@morimelon/deep-freeze",
   "version": "1.1.0",
   "description": "Freeze nested arrays and plain objects, including cycles.",
   "type": "module",
@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/x-mori/minimori-packages.git",
+    "url": "git+https://github.com/morimelon/minimori-packages.git",
     "directory": "packages/npm/deep-freeze"
   },
   "license": "MIT",
@@ -28,8 +28,8 @@
     "registry": "https://npm.pkg.github.com"
   },
   "types": "./src/index.d.ts",
-  "homepage": "https://github.com/x-mori/minimori-packages/tree/main/packages/npm/deep-freeze#readme",
+  "homepage": "https://github.com/morimelon/minimori-packages/tree/main/packages/npm/deep-freeze#readme",
   "bugs": {
-    "url": "https://github.com/x-mori/minimori-packages/issues"
+    "url": "https://github.com/morimelon/minimori-packages/issues"
   }
 }

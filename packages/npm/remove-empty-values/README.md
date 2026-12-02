@@ -1,9 +1,9 @@
-# @x-mori/remove-empty-values
+# @morimelon/remove-empty-values
 
 Copy an object without its `null` and `undefined` values (and optionally empty strings) — for cleaning query parameters, form data, or API payloads.
 
 ```js
-import { removeEmptyValues } from '@x-mori/remove-empty-values';
+import { removeEmptyValues } from '@morimelon/remove-empty-values';
 
 removeEmptyValues({ name: 'Ada', email: null, phone: undefined, age: 0 });
 // { name: 'Ada', age: 0 }
@@ -11,17 +11,17 @@ removeEmptyValues({ name: 'Ada', email: null, phone: undefined, age: 0 });
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/remove-empty-values
+npm install @morimelon/remove-empty-values
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

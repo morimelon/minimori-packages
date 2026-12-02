@@ -1,4 +1,4 @@
-# x-mori-redact-secrets
+# morimelon-redact-secrets
 
 Hide passwords, tokens, API keys, and Bearer credentials in nested hashes, arrays, and strings before they are logged or sent to an error tracker.
 
@@ -18,15 +18,15 @@ Requires Ruby 3.1 or newer; no runtime dependencies.
 The gem is published to GitHub Packages, which requires authentication even for public packages. Add it to your `Gemfile`:
 
 ```ruby
-source 'https://rubygems.pkg.github.com/x-mori' do
-  gem 'x-mori-redact-secrets', '~> 1.1'
+source 'https://rubygems.pkg.github.com/morimelon' do
+  gem 'morimelon-redact-secrets', '~> 1.1'
 end
 ```
 
 Then give Bundler a token with the `read:packages` scope, and install:
 
 ```sh
-bundle config set --global https://rubygems.pkg.github.com/x-mori YOUR_GITHUB_USERNAME:YOUR_TOKEN
+bundle config set --global https://rubygems.pkg.github.com/morimelon YOUR_GITHUB_USERNAME:YOUR_TOKEN
 bundle install
 ```
 

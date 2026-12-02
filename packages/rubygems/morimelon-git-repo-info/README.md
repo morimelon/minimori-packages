@@ -1,12 +1,12 @@
-# x-mori-git-repo-info
+# morimelon-git-repo-info
 
 Extract the GitHub owner and repository name from a Git remote URL, in any of the formats Git uses.
 
 ```ruby
 require 'x_mori/git_repo_info'
 
-XMori::GitRepoInfo.parse('git@github.com:x-mori/minimori-packages.git')
-# => { owner: "x-mori", repo: "minimori-packages" }
+XMori::GitRepoInfo.parse('git@github.com:morimelon/minimori-packages.git')
+# => { owner: "morimelon", repo: "minimori-packages" }
 ```
 
 ## Install
@@ -16,15 +16,15 @@ Requires Ruby 3.1 or newer; no runtime dependencies.
 The gem is published to GitHub Packages, which requires authentication even for public packages. Add it to your `Gemfile`:
 
 ```ruby
-source 'https://rubygems.pkg.github.com/x-mori' do
-  gem 'x-mori-git-repo-info', '~> 1.1'
+source 'https://rubygems.pkg.github.com/morimelon' do
+  gem 'morimelon-git-repo-info', '~> 1.1'
 end
 ```
 
 Then give Bundler a token with the `read:packages` scope, and install:
 
 ```sh
-bundle config set --global https://rubygems.pkg.github.com/x-mori YOUR_GITHUB_USERNAME:YOUR_TOKEN
+bundle config set --global https://rubygems.pkg.github.com/morimelon YOUR_GITHUB_USERNAME:YOUR_TOKEN
 bundle install
 ```
 

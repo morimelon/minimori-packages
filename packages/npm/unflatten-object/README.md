@@ -1,29 +1,29 @@
-# @x-mori/unflatten-object
+# @morimelon/unflatten-object
 
 Expand an object with dot-path keys into nested objects — for form fields named `address.city`, environment-style config, or CSV columns — with protection against prototype pollution.
 
 ```js
-import { unflattenObject } from '@x-mori/unflatten-object';
+import { unflattenObject } from '@morimelon/unflatten-object';
 
 unflattenObject({ 'db.host': 'localhost', 'db.port': 5432, debug: true });
 // { db: { host: 'localhost', port: 5432 }, debug: true }
 ```
 
-This reverses [`@x-mori/flatten-object`](https://github.com/x-mori/minimori-packages/tree/main/packages/npm/flatten-object).
+This reverses [`@morimelon/flatten-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/flatten-object).
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/unflatten-object
+npm install @morimelon/unflatten-object
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

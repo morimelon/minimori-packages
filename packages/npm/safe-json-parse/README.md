@@ -1,9 +1,9 @@
-# @x-mori/safe-json-parse
+# @morimelon/safe-json-parse
 
 Parse JSON without `try`/`catch`: get back either the data or the parse error.
 
 ```js
-import { safeJsonParse } from '@x-mori/safe-json-parse';
+import { safeJsonParse } from '@morimelon/safe-json-parse';
 
 const { data, error } = safeJsonParse(requestBody);
 if (error) return res.status(400).send('Invalid JSON');
@@ -12,17 +12,17 @@ handle(data);
 
 ## Install
 
-This package is published to GitHub Packages. Add the `@x-mori` scope to your project's `.npmrc` once:
+This package is published to GitHub Packages. Add the `@morimelon` scope to your project's `.npmrc` once:
 
 ```ini
-@x-mori:registry=https://npm.pkg.github.com
+@morimelon:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
 ```
 
 The token needs the `read:packages` scope. Then install:
 
 ```sh
-npm install @x-mori/safe-json-parse
+npm install @morimelon/safe-json-parse
 ```
 
 Requires Node.js 20 or newer. The package is an ES module with TypeScript types and no runtime dependencies.

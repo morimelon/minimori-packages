@@ -1,32 +1,32 @@
 PATH
-  remote: packages/rubygems/x-mori-console-prefix
+  remote: packages/rubygems/morimelon-console-prefix
   specs:
-    x-mori-console-prefix (1.1.0)
+    morimelon-console-prefix (1.1.0)
 
 PATH
-  remote: packages/rubygems/x-mori-git-repo-info
+  remote: packages/rubygems/morimelon-git-repo-info
   specs:
-    x-mori-git-repo-info (1.1.0)
+    morimelon-git-repo-info (1.1.0)
 
 PATH
-  remote: packages/rubygems/x-mori-once-async
+  remote: packages/rubygems/morimelon-once-async
   specs:
-    x-mori-once-async (1.1.0)
+    morimelon-once-async (1.1.0)
 
 PATH
-  remote: packages/rubygems/x-mori-package-version
+  remote: packages/rubygems/morimelon-package-version
   specs:
-    x-mori-package-version (1.1.0)
+    morimelon-package-version (1.1.0)
 
 PATH
-  remote: packages/rubygems/x-mori-port-check
+  remote: packages/rubygems/morimelon-port-check
   specs:
-    x-mori-port-check (1.1.0)
+    morimelon-port-check (1.1.0)
 
 PATH
-  remote: packages/rubygems/x-mori-redact-secrets
+  remote: packages/rubygems/morimelon-redact-secrets
   specs:
-    x-mori-redact-secrets (1.1.0)
+    morimelon-redact-secrets (1.1.0)
 
 PATH
   remote: packages/rubygems/xmori-copy-to-clipboard-cli
@@ -58,12 +58,12 @@ DEPENDENCIES
   minitest
   rbs (= 3.4.0)
   ruby-lsp (= 0.26.11)
-  x-mori-console-prefix!
-  x-mori-git-repo-info!
-  x-mori-once-async!
-  x-mori-package-version!
-  x-mori-port-check!
-  x-mori-redact-secrets!
+  morimelon-console-prefix!
+  morimelon-git-repo-info!
+  morimelon-once-async!
+  morimelon-package-version!
+  morimelon-port-check!
+  morimelon-redact-secrets!
   xmori-copy-to-clipboard-cli!
 
 BUNDLED WITH
