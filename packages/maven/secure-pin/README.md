@@ -3,14 +3,14 @@
 Generate cryptographically random numeric PINs and verification codes, such as the 6-digit codes sent by email or SMS.
 
 ```java
-import io.github.xmori.securepin.SecurePin;
+import io.github.morimelon.securepin.SecurePin;
 
 String code = SecurePin.generate(6); // for example "048213"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:secure-pin:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:secure-pin:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>secure-pin</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:secure-pin:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:secure-pin:1.1.0")`.
 
 ## Using verification codes safely
 

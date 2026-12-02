@@ -29,9 +29,9 @@ PATH
     morimelon-redact-secrets (1.1.0)
 
 PATH
-  remote: packages/rubygems/xmori-copy-to-clipboard-cli
+  remote: packages/rubygems/morimelon-copy-to-clipboard-cli
   specs:
-    xmori-copy-to-clipboard-cli (1.1.0)
+    morimelon-copy-to-clipboard-cli (1.1.0)
 
 GEM
   remote: https://rubygems.org/
@@ -64,7 +64,7 @@ DEPENDENCIES
   morimelon-package-version!
   morimelon-port-check!
   morimelon-redact-secrets!
-  xmori-copy-to-clipboard-cli!
+  morimelon-copy-to-clipboard-cli!
 
 BUNDLED WITH
    2.5.22

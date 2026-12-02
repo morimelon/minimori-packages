@@ -3,14 +3,14 @@
 Append path segments to a base URL with exactly one slash between parts, keeping the base URL's query string and fragment.
 
 ```java
-import io.github.xmori.joinurl.JoinUrl;
+import io.github.morimelon.joinurl.JoinUrl;
 
 JoinUrl.join("https://api.example.com/v1/", "/users/", "42"); // "https://api.example.com/v1/users/42"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:join-url:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:join-url:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>join-url</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:join-url:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:join-url:1.1.0")`.
 
 ## Usage
 

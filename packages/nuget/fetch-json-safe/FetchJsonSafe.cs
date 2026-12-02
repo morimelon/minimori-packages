@@ -1,6 +1,6 @@
 using System.Net;
 using System.Net.Http.Json;
-namespace XMori.FetchJsonSafe;
+namespace Morimelon.FetchJsonSafe;
 /// <summary>The outcome of <see cref="JsonFetch.GetAsync{T}"/>.</summary>
 /// <param name="Success"><see langword="true"/> when the server returned a 2xx status and the body was read as JSON.</param>
 /// <param name="Data">The deserialized body on success; otherwise the default value. A JSON body of <c>null</c> also gives the default.</param>

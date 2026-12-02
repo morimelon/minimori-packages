@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 using System.Diagnostics;
-namespace XMori.MemoizeAsync;
+namespace Morimelon.MemoizeAsync;
 /// <summary>Caches successful async results by key for a fixed time, and shares in-flight work between concurrent callers.</summary>
 /// <typeparam name="TKey">Cache key type. Keys are compared with the default equality comparer.</typeparam>
 /// <typeparam name="TValue">Cached result type.</typeparam>

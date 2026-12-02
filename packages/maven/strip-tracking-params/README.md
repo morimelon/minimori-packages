@@ -3,7 +3,7 @@
 Remove analytics and ad-click tracking parameters (`utm_*`, `fbclid`, `gclid`, `msclkid`) from URLs before storing, comparing, or sharing them.
 
 ```java
-import io.github.xmori.striptrackingparams.StripTrackingParams;
+import io.github.morimelon.striptrackingparams.StripTrackingParams;
 
 StripTrackingParams.strip("https://example.com/post?id=7&utm_source=news&fbclid=abc#top");
 // "https://example.com/post?id=7#top"
@@ -11,7 +11,7 @@ StripTrackingParams.strip("https://example.com/post?id=7&utm_source=news&fbclid=
 
 ## Install
 
-Maven coordinates: `io.github.xmori:strip-tracking-params:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:strip-tracking-params:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -25,7 +25,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>strip-tracking-params</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:strip-tracking-params:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:strip-tracking-params:1.1.0")`.
 
 ## Usage
 

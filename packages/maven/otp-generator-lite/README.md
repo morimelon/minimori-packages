@@ -3,14 +3,14 @@
 Generate RFC 6238 time-based one-time passwords (TOTP) — the 6-digit codes shown by Google Authenticator, Microsoft Authenticator, 1Password, and similar apps.
 
 ```java
-import io.github.xmori.otpgeneratorlite.OtpGeneratorLite;
+import io.github.morimelon.otpgeneratorlite.OtpGeneratorLite;
 
 String code = OtpGeneratorLite.generate(secretBytes, Instant.now(), 6, 30); // for example "492039"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:otp-generator-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:otp-generator-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>otp-generator-lite</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:otp-generator-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:otp-generator-lite:1.1.0")`.
 
 ## Usage
 

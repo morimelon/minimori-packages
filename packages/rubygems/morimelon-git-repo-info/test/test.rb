@@ -1,5 +1,5 @@
 require 'minitest/autorun'
-require 'x_mori/git_repo_info'
+require 'morimelon/git_repo_info'
 
 class PackageTest < Minitest::Test
   EXPECTED = { owner: 'morimelon', repo: 'minimori-packages' }.freeze
@@ -14,16 +14,16 @@ class PackageTest < Minitest::Test
       'HTTPS://GitHub.com/morimelon/minimori-packages',
       'ssh://git@github.com/morimelon/minimori-packages.git',
       'git://github.com/morimelon/minimori-packages.git'
-    ].each { |remote| assert_equal EXPECTED, XMori::GitRepoInfo.parse(remote), remote }
+    ].each { |remote| assert_equal EXPECTED, Morimelon::GitRepoInfo.parse(remote), remote }
   end
 
   def test_keeps_dots_in_repository_names
-    assert_equal({ owner: 'a', repo: 'my.site' }, XMori::GitRepoInfo.parse('https://github.com/a/my.site.git'))
+    assert_equal({ owner: 'a', repo: 'my.site' }, Morimelon::GitRepoInfo.parse('https://github.com/a/my.site.git'))
   end
 
   def test_rejects_other_hosts_and_malformed_remotes
     ['https://gitlab.com/a/b', 'https://github.com/only-owner', 'https://github.com/a/b/c', 'not a url', 'http://github.com/a/b', nil].each do |remote|
-      assert_raises(ArgumentError, remote.inspect) { XMori::GitRepoInfo.parse(remote) }
+      assert_raises(ArgumentError, remote.inspect) { Morimelon::GitRepoInfo.parse(remote) }
     end
   end
 end

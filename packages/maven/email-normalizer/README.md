@@ -3,14 +3,14 @@
 Normalize email addresses for storage and comparison: trim whitespace and lowercase the domain, while keeping the local part exactly as typed.
 
 ```java
-import io.github.xmori.emailnormalizer.EmailNormalizer;
+import io.github.morimelon.emailnormalizer.EmailNormalizer;
 
 EmailNormalizer.normalize("  Jane.Doe@Example.COM "); // "Jane.Doe@example.com"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:email-normalizer:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:email-normalizer:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>email-normalizer</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:email-normalizer:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:email-normalizer:1.1.0")`.
 
 ## Usage
 

@@ -1,5 +1,5 @@
 using System.Runtime.InteropServices;
-namespace XMori.RateLimitMemory;
+namespace Morimelon.RateLimitMemory;
 /// <summary>Enforces a fixed-window request limit per string key, in memory.</summary>
 /// <remarks>
 /// <para>Each key gets its own window, which starts at that key's first request. Up to the limit of requests are

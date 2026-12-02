@@ -1,0 +1,12 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Copies standard input to the system clipboard, for example: echo hello | morimelon-copy
+require 'morimelon/copy_to_clipboard_cli'
+
+begin
+  Morimelon::CopyToClipboardCli.copy($stdin.binmode.read)
+rescue RuntimeError => e
+  warn "morimelon-copy: #{e.message}"
+  exit 1
+end

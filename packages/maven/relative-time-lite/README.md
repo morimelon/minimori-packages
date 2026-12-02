@@ -3,14 +3,14 @@
 Describe a moment relative to now in short English text such as `5 minutes ago` or `in 2 days` — for comment timestamps, activity feeds, and deadlines.
 
 ```java
-import io.github.xmori.relativetimelite.RelativeTimeLite;
+import io.github.morimelon.relativetimelite.RelativeTimeLite;
 
 RelativeTimeLite.format(comment.createdAt(), Instant.now()); // "3 hours ago"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:relative-time-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:relative-time-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>relative-time-lite</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:relative-time-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:relative-time-lite:1.1.0")`.
 
 ## API
 

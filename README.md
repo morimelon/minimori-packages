@@ -36,7 +36,7 @@ Small, dependency-free developer utilities for four ecosystems, each published s
 | [`@morimelon/timeout-promise`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/timeout-promise#readme) | Reject a promise that takes too long. |
 | [`@morimelon/unflatten-object`](https://github.com/morimelon/minimori-packages/tree/main/packages/npm/unflatten-object#readme) | Expand dot-path keys into nested objects. |
 
-### Maven — `io.github.xmori:*`
+### Maven — `io.github.morimelon:*`
 
 | Artifact | What it does |
 | --- | --- |
@@ -59,19 +59,19 @@ Small, dependency-free developer utilities for four ecosystems, each published s
 | [`strip-tracking-params`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/strip-tracking-params#readme) | Remove `utm_*`, `fbclid`, and similar parameters. |
 | [`url-normalizer-lite`](https://github.com/morimelon/minimori-packages/tree/main/packages/maven/url-normalizer-lite#readme) | Normalize HTTP URLs for comparison. |
 
-### NuGet — `XMori.*`
+### NuGet — `Morimelon.*`
 
 | Package | What it does |
 | --- | --- |
-| [`XMori.ApiErrorNormalizer`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/api-error-normalizer#readme) | Convert HTTP and other exceptions to one error record. |
-| [`XMori.AsyncQueueLite`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/async-queue-lite#readme) | Limit how many async operations run at once. |
-| [`XMori.DebouncePromise`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/debounce-promise#readme) | Debounce async calls and share the result. |
-| [`XMori.FetchJsonSafe`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-json-safe#readme) | JSON GET that returns a result instead of throwing. |
-| [`XMori.FetchRetry`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-retry#readme) | Retry GET requests on 429, 5xx, and network errors. |
-| [`XMori.FetchTimeout`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-timeout#readme) | Per-request deadline for GET requests. |
-| [`XMori.IsPrivateIp`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/is-private-ip#readme) | Detect private, loopback, and link-local IP addresses. |
-| [`XMori.MemoizeAsync`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/memoize-async#readme) | Cache async results by key for a fixed time. |
-| [`XMori.RateLimitMemory`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/rate-limit-memory#readme) | In-memory fixed-window rate limiter per key. |
+| [`Morimelon.ApiErrorNormalizer`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/api-error-normalizer#readme) | Convert HTTP and other exceptions to one error record. |
+| [`Morimelon.AsyncQueueLite`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/async-queue-lite#readme) | Limit how many async operations run at once. |
+| [`Morimelon.DebouncePromise`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/debounce-promise#readme) | Debounce async calls and share the result. |
+| [`Morimelon.FetchJsonSafe`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-json-safe#readme) | JSON GET that returns a result instead of throwing. |
+| [`Morimelon.FetchRetry`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-retry#readme) | Retry GET requests on 429, 5xx, and network errors. |
+| [`Morimelon.FetchTimeout`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-timeout#readme) | Per-request deadline for GET requests. |
+| [`Morimelon.IsPrivateIp`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/is-private-ip#readme) | Detect private, loopback, and link-local IP addresses. |
+| [`Morimelon.MemoizeAsync`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/memoize-async#readme) | Cache async results by key for a fixed time. |
+| [`Morimelon.RateLimitMemory`](https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/rate-limit-memory#readme) | In-memory fixed-window rate limiter per key. |
 
 ### RubyGems
 
@@ -83,7 +83,7 @@ Small, dependency-free developer utilities for four ecosystems, each published s
 | [`morimelon-package-version`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-package-version#readme) | Installed version of a gem. |
 | [`morimelon-port-check`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-port-check#readme) | Check and find free local TCP ports. |
 | [`morimelon-redact-secrets`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-redact-secrets#readme) | Hide secrets in nested data before logging. |
-| [`xmori-copy-to-clipboard-cli`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/xmori-copy-to-clipboard-cli#readme) | Copy text to the clipboard, with an `xmori-copy` command. |
+| [`morimelon-copy-to-clipboard-cli`](https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-copy-to-clipboard-cli#readme) | Copy text to the clipboard, with an `morimelon-copy` command. |
 
 ## Use a package
 
@@ -92,8 +92,8 @@ GitHub Packages requires authentication to install packages, including public on
 | Registry | Configure once | Then install |
 | --- | --- | --- |
 | npm | `.npmrc`: `@morimelon:registry=https://npm.pkg.github.com` and `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` | `npm install @morimelon/env-required` |
-| Maven | Repository `https://maven.pkg.github.com/morimelon/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.xmori:initials-from-name:1.1.0` |
-| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/morimelon/index.json --name github-morimelon --username USER --password TOKEN` | `dotnet add package XMori.IsPrivateIp --version 1.1.0` |
+| Maven | Repository `https://maven.pkg.github.com/morimelon/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.morimelon:initials-from-name:1.1.0` |
+| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/morimelon/index.json --name github-morimelon --username USER --password TOKEN` | `dotnet add package Morimelon.IsPrivateIp --version 1.1.0` |
 | RubyGems | `bundle config set --global https://rubygems.pkg.github.com/morimelon USER:TOKEN` | `source 'https://rubygems.pkg.github.com/morimelon' do gem 'morimelon-port-check' end` |
 
 GitHub's registry guides: [npm](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry), [Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry), [NuGet](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry), [RubyGems](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry).

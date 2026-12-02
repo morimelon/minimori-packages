@@ -3,14 +3,14 @@
 Generate cryptographically random strings from an alphabet you choose — for API tokens, temporary passwords, and nonces.
 
 ```java
-import io.github.xmori.randomstringsecure.RandomStringSecure;
+import io.github.morimelon.randomstringsecure.RandomStringSecure;
 
 String token = RandomStringSecure.generate(32, "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789");
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:random-string-secure:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:random-string-secure:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>random-string-secure</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:random-string-secure:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:random-string-secure:1.1.0")`.
 
 ## Usage
 

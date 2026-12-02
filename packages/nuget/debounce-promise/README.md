@@ -1,9 +1,9 @@
-# XMori.DebouncePromise
+# Morimelon.DebouncePromise
 
 Debounce async work: when calls arrive in a burst, run the action **once** with the latest argument after a quiet period, and give every caller in the burst the same result.
 
 ```csharp
-using XMori.DebouncePromise;
+using Morimelon.DebouncePromise;
 
 var search = new AsyncDebouncer<string, SearchResult>(query => api.SearchAsync(query), TimeSpan.FromMilliseconds(300));
 
@@ -20,7 +20,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.DebouncePromise --version 1.1.0
+dotnet add package Morimelon.DebouncePromise --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

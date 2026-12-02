@@ -3,7 +3,7 @@
 Format byte counts as readable sizes, using SI units (`1.5 MB`, powers of 1000) or binary units (`1.5 MiB`, powers of 1024).
 
 ```java
-import io.github.xmori.humanfilesize.HumanFileSize;
+import io.github.morimelon.humanfilesize.HumanFileSize;
 
 HumanFileSize.format(1_500, false);    // "1.5 KB"
 HumanFileSize.format(1_572_864, true); // "1.5 MiB"
@@ -11,7 +11,7 @@ HumanFileSize.format(1_572_864, true); // "1.5 MiB"
 
 ## Install
 
-Maven coordinates: `io.github.xmori:human-file-size:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:human-file-size:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -25,7 +25,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>human-file-size</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:human-file-size:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:human-file-size:1.1.0")`.
 
 ## Usage
 

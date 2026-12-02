@@ -1,10 +1,10 @@
 require 'minitest/autorun'
 require 'stringio'
-require 'x_mori/console_prefix'
+require 'morimelon/console_prefix'
 
 class PackageTest < Minitest::Test
   def logger(io)
-    XMori::ConsolePrefix.new('app', io: io, clock: -> { Time.utc(2026, 1, 15, 9, 30) })
+    Morimelon::ConsolePrefix.new('app', io: io, clock: -> { Time.utc(2026, 1, 15, 9, 30) })
   end
 
   def test_writes_prefixed_line

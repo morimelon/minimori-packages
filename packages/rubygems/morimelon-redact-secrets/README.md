@@ -3,9 +3,9 @@
 Hide passwords, tokens, API keys, and Bearer credentials in nested hashes, arrays, and strings before they are logged or sent to an error tracker.
 
 ```ruby
-require 'x_mori/redact_secrets'
+require 'morimelon/redact_secrets'
 
-XMori::RedactSecrets.call(
+Morimelon::RedactSecrets.call(
   { user: 'ada', password: 'hunter2', headers: { 'Authorization' => 'Bearer abc' }, note: 'retry with Bearer xyz' }
 )
 # => { user: "ada", password: "[REDACTED]", headers: { "Authorization" => "[REDACTED]" }, note: "retry with Bearer [REDACTED]" }
@@ -33,13 +33,13 @@ bundle install
 ## Usage
 
 ```ruby
-logger.info(XMori::RedactSecrets.call(params.to_unsafe_h))    # Rails request parameters
-Sentry.set_context('payload', XMori::RedactSecrets.call(payload))
+logger.info(Morimelon::RedactSecrets.call(params.to_unsafe_h))    # Rails request parameters
+Sentry.set_context('payload', Morimelon::RedactSecrets.call(payload))
 ```
 
 ## API
 
-### `XMori::RedactSecrets.call(value) → Object`
+### `Morimelon::RedactSecrets.call(value) → Object`
 
 Returns a sanitized copy of `value`. The input is never modified.
 
@@ -52,7 +52,7 @@ Returns a sanitized copy of `value`. The input is never modified.
 
 A hash or array that contains itself is replaced by `"[Circular]"` where it repeats. The same object appearing twice without a cycle is sanitized both times. Hash subclasses and default values are not preserved in the copy.
 
-### `XMori::RedactSecrets::PATTERN`
+### `Morimelon::RedactSecrets::PATTERN`
 
 ```ruby
 /(?:password|passwd|token|secret|api[_-]?key|authorization)/i

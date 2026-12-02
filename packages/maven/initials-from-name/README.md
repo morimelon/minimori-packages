@@ -3,7 +3,7 @@
 Build uppercase initials from a person's name, for avatar placeholders and compact labels.
 
 ```java
-import io.github.xmori.initialsfromname.InitialsFromName;
+import io.github.morimelon.initialsfromname.InitialsFromName;
 
 InitialsFromName.of("Ada Lovelace");   // "AL"
 InitialsFromName.of("émile zola");     // "ÉZ"
@@ -11,7 +11,7 @@ InitialsFromName.of("émile zola");     // "ÉZ"
 
 ## Install
 
-Maven coordinates: `io.github.xmori:initials-from-name:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:initials-from-name:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -25,7 +25,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>initials-from-name</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:initials-from-name:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:initials-from-name:1.1.0")`.
 
 ## Usage
 

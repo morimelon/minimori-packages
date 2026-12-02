@@ -3,7 +3,7 @@
 Give simple, explainable feedback on a password's length and character variety — a score from 0 to 5 plus a list of suggestions for sign-up forms.
 
 ```java
-import io.github.xmori.passwordstrengthlite.PasswordStrengthLite;
+import io.github.morimelon.passwordstrengthlite.PasswordStrengthLite;
 
 PasswordStrengthLite.Result result = PasswordStrengthLite.analyze("correct horse");
 result.score();  // 2
@@ -14,7 +14,7 @@ result.advice(); // [A longer passphrase is stronger, Mix letter case, Add a num
 
 ## Install
 
-Maven coordinates: `io.github.xmori:password-strength-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:password-strength-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -28,7 +28,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>password-strength-lite</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -49,7 +49,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:password-strength-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:password-strength-lite:1.1.0")`.
 
 ## API
 

@@ -1,9 +1,9 @@
-# XMori.ApiErrorNormalizer
+# Morimelon.ApiErrorNormalizer
 
 Turn `HttpRequestException`, cancellations, and other exceptions into one small record — kind, message, and HTTP status — for consistent logging and API error responses.
 
 ```csharp
-using XMori.ApiErrorNormalizer;
+using Morimelon.ApiErrorNormalizer;
 
 try { await client.GetStringAsync(uri); }
 catch (Exception exception) {
@@ -20,7 +20,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.ApiErrorNormalizer --version 1.1.0
+dotnet add package Morimelon.ApiErrorNormalizer --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

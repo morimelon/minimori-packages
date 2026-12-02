@@ -3,14 +3,14 @@
 Count the weekdays (Monday through Friday) between two dates, inclusive, in constant time.
 
 ```java
-import io.github.xmori.businessdays.BusinessDays;
+import io.github.morimelon.businessdays.BusinessDays;
 
 long days = BusinessDays.count(LocalDate.of(2026, 1, 5), LocalDate.of(2026, 1, 16)); // 10
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:business-days:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:business-days:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>business-days</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:business-days:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:business-days:1.1.0")`.
 
 ## Usage
 

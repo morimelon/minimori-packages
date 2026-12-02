@@ -5,8 +5,8 @@ import { join } from 'node:path';
 const owner = 'morimelon';
 const expected = {
   npm: readdirSync('packages/npm').map(folder => JSON.parse(readFileSync(join('packages/npm', folder, 'package.json'))).name.split('/')[1]),
-  maven: readdirSync('packages/maven').map(folder => `io.github.xmori.${folder}`),
-  nuget: readdirSync('packages/nuget').map(folder => `XMori.${folder.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('')}`),
+  maven: readdirSync('packages/maven').map(folder => `io.github.morimelon.${folder}`),
+  nuget: readdirSync('packages/nuget').map(folder => `Morimelon.${folder.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('')}`),
   rubygems: readdirSync('packages/rubygems'),
 };
 

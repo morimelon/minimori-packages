@@ -3,7 +3,7 @@
 Generate a list of dates from a start to an end date, stepping by days, weeks, or months. Monthly steps stay on the original day of the month where it exists.
 
 ```java
-import io.github.xmori.daterange.DateRange;
+import io.github.morimelon.daterange.DateRange;
 
 DateRange.between(LocalDate.of(2026, 1, 31), LocalDate.of(2026, 4, 30), ChronoUnit.MONTHS);
 // [2026-01-31, 2026-02-28, 2026-03-31, 2026-04-30]
@@ -11,7 +11,7 @@ DateRange.between(LocalDate.of(2026, 1, 31), LocalDate.of(2026, 4, 30), ChronoUn
 
 ## Install
 
-Maven coordinates: `io.github.xmori:date-range:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:date-range:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -25,7 +25,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>date-range</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:date-range:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:date-range:1.1.0")`.
 
 ## Usage
 

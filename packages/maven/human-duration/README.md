@@ -3,14 +3,14 @@
 Format a duration in milliseconds as compact text such as `1d 2h 5m` or `45s`, for logs, CLIs, and dashboards.
 
 ```java
-import io.github.xmori.humanduration.HumanDuration;
+import io.github.morimelon.humanduration.HumanDuration;
 
 HumanDuration.format(3_720_000); // "1h 2m"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:human-duration:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:human-duration:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>human-duration</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:human-duration:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:human-duration:1.1.0")`.
 
 ## Usage
 

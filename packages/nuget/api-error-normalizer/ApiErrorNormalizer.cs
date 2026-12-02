@@ -1,5 +1,5 @@
 using System.Net;
-namespace XMori.ApiErrorNormalizer;
+namespace Morimelon.ApiErrorNormalizer;
 /// <summary>A common error shape for HTTP failures, cancellations, and other exceptions.</summary>
 /// <param name="Message">Human-readable error text taken from the exception, or the caller's message.</param>
 /// <param name="StatusCode">HTTP status code when one is known; otherwise <see langword="null"/>.</param>

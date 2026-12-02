@@ -1,9 +1,9 @@
-# XMori.RateLimitMemory
+# Morimelon.RateLimitMemory
 
 A small in-memory, fixed-window rate limiter per key — for example, 5 login attempts per minute per IP address.
 
 ```csharp
-using XMori.RateLimitMemory;
+using Morimelon.RateLimitMemory;
 
 var limiter = new MemoryRateLimiter(limit: 5, window: TimeSpan.FromMinutes(1));
 
@@ -18,7 +18,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.RateLimitMemory --version 1.1.0
+dotnet add package Morimelon.RateLimitMemory --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <PackageId>XMori.FetchRetry</PackageId><Version>1.1.0</Version>
+    <PackageId>Morimelon.FetchRetry</PackageId><Version>1.1.0</Version>
     <Description>Retry idempotent HTTP GET requests on transient status codes.</Description><Authors>morimelon</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageProjectUrl>https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/fetch-retry</PackageProjectUrl><RepositoryUrl>https://github.com/morimelon/minimori-packages</RepositoryUrl><RepositoryType>git</RepositoryType>

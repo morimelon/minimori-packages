@@ -1,9 +1,9 @@
-# XMori.AsyncQueueLite
+# Morimelon.AsyncQueueLite
 
 Limit how many asynchronous operations run at the same time — for example, at most 4 HTTP requests or database calls in flight.
 
 ```csharp
-using XMori.AsyncQueueLite;
+using Morimelon.AsyncQueueLite;
 
 using var queue = new AsyncQueue(4);
 var pages = await Task.WhenAll(urls.Select(url => queue.EnqueueAsync(() => client.GetStringAsync(url))));
@@ -17,7 +17,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.AsyncQueueLite --version 1.1.0
+dotnet add package Morimelon.AsyncQueueLite --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

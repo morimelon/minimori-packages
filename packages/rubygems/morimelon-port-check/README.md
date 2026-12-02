@@ -3,10 +3,10 @@
 Check whether a local TCP port is free, and find the next free port in a range — for development servers, test setups, and CLI tools.
 
 ```ruby
-require 'x_mori/port_check'
+require 'morimelon/port_check'
 
-XMori::PortCheck.available?(3000)    # => true or false
-XMori::PortCheck.next_free(3000)     # => first free port from 3000 through 3099, or nil
+Morimelon::PortCheck.available?(3000)    # => true or false
+Morimelon::PortCheck.next_free(3000)     # => first free port from 3000 through 3099, or nil
 ```
 
 ## Install
@@ -31,7 +31,7 @@ bundle install
 ## Usage
 
 ```ruby
-port = XMori::PortCheck.next_free(8080, limit: 20) or abort 'No free port from 8080 through 8099'
+port = Morimelon::PortCheck.next_free(8080, limit: 20) or abort 'No free port from 8080 through 8099'
 puts "Starting on http://localhost:#{port}"
 ```
 
@@ -44,7 +44,7 @@ port = server.addr[1]
 
 ## API
 
-### `XMori::PortCheck.available?(port, host: '127.0.0.1') → Boolean`
+### `Morimelon::PortCheck.available?(port, host: '127.0.0.1') → Boolean`
 
 Tries to open a TCP listener on `host:port` and closes it immediately.
 
@@ -54,7 +54,7 @@ Tries to open a TCP listener on `host:port` and closes it immediately.
 
 Raises `ArgumentError` when `port` is not an Integer from 0 through 65535, and other `SystemCallError`s from binding, for example `EADDRNOTAVAIL` when `host` is not an address of this machine.
 
-### `XMori::PortCheck.next_free(start, host: '127.0.0.1', limit: 100) → Integer or nil`
+### `Morimelon::PortCheck.next_free(start, host: '127.0.0.1', limit: 100) → Integer or nil`
 
 Tests ports `start`, `start + 1`, … and returns the first available one. At most `limit` ports are tested, and the search stops at 65535. Returns `nil` when none is free.
 

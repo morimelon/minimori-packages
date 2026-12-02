@@ -3,9 +3,9 @@
 Extract the GitHub owner and repository name from a Git remote URL, in any of the formats Git uses.
 
 ```ruby
-require 'x_mori/git_repo_info'
+require 'morimelon/git_repo_info'
 
-XMori::GitRepoInfo.parse('git@github.com:morimelon/minimori-packages.git')
+Morimelon::GitRepoInfo.parse('git@github.com:morimelon/minimori-packages.git')
 # => { owner: "morimelon", repo: "minimori-packages" }
 ```
 
@@ -34,13 +34,13 @@ Build links from the current repository's remote:
 
 ```ruby
 remote = `git remote get-url origin`.strip
-info = XMori::GitRepoInfo.parse(remote)
+info = Morimelon::GitRepoInfo.parse(remote)
 puts "https://github.com/#{info[:owner]}/#{info[:repo]}/actions"
 ```
 
 ## API
 
-### `XMori::GitRepoInfo.parse(remote) → Hash`
+### `Morimelon::GitRepoInfo.parse(remote) → Hash`
 
 Returns a new hash with `:owner` and `:repo` keys.
 

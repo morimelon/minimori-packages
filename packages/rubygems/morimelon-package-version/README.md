@@ -3,9 +3,9 @@
 Look up the installed version of a Ruby gem as a string, without loading the gem.
 
 ```ruby
-require 'x_mori/package_version'
+require 'morimelon/package_version'
 
-XMori::PackageVersion.of('rake') # => "13.2.1"
+Morimelon::PackageVersion.of('rake') # => "13.2.1"
 ```
 
 ## Install
@@ -33,7 +33,7 @@ Report dependency versions in a health or diagnostics endpoint:
 
 ```ruby
 versions = %w[rails puma sidekiq].to_h do |name|
-  [name, XMori::PackageVersion.of(name)]
+  [name, Morimelon::PackageVersion.of(name)]
 rescue Gem::LoadError
   [name, nil]
 end
@@ -42,12 +42,12 @@ end
 Compare versions with `Gem::Version`, not as strings:
 
 ```ruby
-Gem::Version.new(XMori::PackageVersion.of('rack')) >= Gem::Version.new('3.0')
+Gem::Version.new(Morimelon::PackageVersion.of('rack')) >= Gem::Version.new('3.0')
 ```
 
 ## API
 
-### `XMori::PackageVersion.of(name) → String`
+### `Morimelon::PackageVersion.of(name) → String`
 
 Returns the version of the installed gem `name`, such as `"7.1.3"`. The name is exact and case-sensitive.
 

@@ -3,7 +3,7 @@
 Parse URL query strings into an ordered multimap, and build query strings from one, keeping every value of repeated keys.
 
 ```java
-import io.github.xmori.querystringobject.QueryStringObject;
+import io.github.morimelon.querystringobject.QueryStringObject;
 
 Map<String, List<String>> params = QueryStringObject.parse("?tag=java&tag=url&q=hello+world");
 // {tag=[java, url], q=[hello world]}
@@ -11,7 +11,7 @@ Map<String, List<String>> params = QueryStringObject.parse("?tag=java&tag=url&q=
 
 ## Install
 
-Maven coordinates: `io.github.xmori:query-string-object:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:query-string-object:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -25,7 +25,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>query-string-object</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:query-string-object:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:query-string-object:1.1.0")`.
 
 ## Usage
 

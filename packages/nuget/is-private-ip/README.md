@@ -1,9 +1,9 @@
-# XMori.IsPrivateIp
+# Morimelon.IsPrivateIp
 
 Check whether an IP address is loopback, private, link-local, carrier-grade NAT, or unspecified — for example, to refuse requests to internal addresses when fetching user-supplied URLs.
 
 ```csharp
-using XMori.IsPrivateIp;
+using Morimelon.IsPrivateIp;
 
 IpClassifier.IsPrivate("192.168.1.10");    // true
 IpClassifier.IsPrivate("::ffff:10.0.0.1"); // true (IPv4-mapped IPv6)
@@ -18,7 +18,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.IsPrivateIp --version 1.1.0
+dotnet add package Morimelon.IsPrivateIp --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

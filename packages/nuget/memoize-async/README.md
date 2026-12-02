@@ -1,9 +1,9 @@
-# XMori.MemoizeAsync
+# Morimelon.MemoizeAsync
 
 Cache the results of an async function by key for a fixed time, and make concurrent callers for the same key share one in-flight call.
 
 ```csharp
-using XMori.MemoizeAsync;
+using Morimelon.MemoizeAsync;
 
 var users = new AsyncMemoizer<int, User>(id => api.GetUserAsync(id), TimeSpan.FromMinutes(5));
 
@@ -19,7 +19,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.MemoizeAsync --version 1.1.0
+dotnet add package Morimelon.MemoizeAsync --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

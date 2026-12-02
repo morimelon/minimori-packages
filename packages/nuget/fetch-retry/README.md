@@ -1,9 +1,9 @@
-# XMori.FetchRetry
+# Morimelon.FetchRetry
 
 Retry HTTP GET requests after transient failures — HTTP 429, any 5xx, or a network error — with exponential backoff.
 
 ```csharp
-using XMori.FetchRetry;
+using Morimelon.FetchRetry;
 
 using var response = await RetryingFetch.GetAsync(client, new Uri("https://api.example.com/status"));
 response.EnsureSuccessStatusCode();
@@ -17,7 +17,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.FetchRetry --version 1.1.0
+dotnet add package Morimelon.FetchRetry --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

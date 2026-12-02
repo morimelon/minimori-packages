@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <PackageId>XMori.AsyncQueueLite</PackageId><Version>1.1.0</Version>
+    <PackageId>Morimelon.AsyncQueueLite</PackageId><Version>1.1.0</Version>
     <Description>Limit concurrent async operations.</Description><Authors>morimelon</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageProjectUrl>https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/async-queue-lite</PackageProjectUrl><RepositoryUrl>https://github.com/morimelon/minimori-packages</RepositoryUrl><RepositoryType>git</RepositoryType>

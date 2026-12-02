@@ -3,14 +3,14 @@
 Calculate a person's age in completed years from a birth date, with correct handling of birthdays later in the year and 29 February.
 
 ```java
-import io.github.xmori.agefromdate.AgeFromDate;
+import io.github.morimelon.agefromdate.AgeFromDate;
 
 int age = AgeFromDate.years(LocalDate.of(1990, 7, 15), LocalDate.of(2026, 7, 14)); // 35
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:age-from-date:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:age-from-date:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>age-from-date</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:age-from-date:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:age-from-date:1.1.0")`.
 
 ## Usage
 

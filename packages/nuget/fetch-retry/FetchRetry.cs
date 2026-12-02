@@ -1,5 +1,5 @@
 using System.Net;
-namespace XMori.FetchRetry;
+namespace Morimelon.FetchRetry;
 /// <summary>Retries idempotent HTTP GET requests after transient failures, with exponential backoff.</summary>
 /// <example>
 /// <code>

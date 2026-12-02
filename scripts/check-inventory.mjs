@@ -22,7 +22,7 @@ for (const registry of registries) {
       const xml = readFileSync(join(dir, 'pom.xml'), 'utf8');
       const group = xml.match(/<groupId>([^<]+)<\/groupId>/)?.[1];
       const artifact = xml.match(/<artifactId>([^<]+)<\/artifactId>/)?.[1];
-      if (group !== 'io.github.xmori' || artifact !== folder) throw new Error(`Invalid Maven coordinates: ${dir}`);
+      if (group !== 'io.github.morimelon' || artifact !== folder) throw new Error(`Invalid Maven coordinates: ${dir}`);
       name = `${group}:${artifact}`;
     }
     if (registry === 'nuget') {
@@ -30,7 +30,7 @@ for (const registry of registries) {
       if (projects.length !== 1) throw new Error(`Expected one NuGet project: ${dir}`);
       const xml = readFileSync(join(dir, projects[0]), 'utf8');
       name = xml.match(/<PackageId>([^<]+)<\/PackageId>/)?.[1];
-      const expected = `XMori.${folder.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('')}`;
+      const expected = `Morimelon.${folder.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('')}`;
       if (name !== expected) throw new Error(`Invalid NuGet package ID: ${dir}`);
     }
     if (registry === 'rubygems') {

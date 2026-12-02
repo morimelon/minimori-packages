@@ -3,9 +3,9 @@
 Run an expensive block once, lazily, and share its result with every caller — including callers on other threads that arrive while it is still running. Failures are not cached, so the next call retries.
 
 ```ruby
-require 'x_mori/once_async'
+require 'morimelon/once_async'
 
-CONFIG = XMori::OnceAsync.new { YAML.load_file('config.yml') }
+CONFIG = Morimelon::OnceAsync.new { YAML.load_file('config.yml') }
 
 CONFIG.call # reads the file
 CONFIG.call # returns the same object without reading again
@@ -45,7 +45,7 @@ The block must not call `#call` on the same instance, or that thread waits forev
 
 ## API
 
-### `XMori::OnceAsync.new { ... }`
+### `Morimelon::OnceAsync.new { ... }`
 
 Creates the one-time computation. The block does not run until `#call`. Raises `ArgumentError` when no block is given.
 

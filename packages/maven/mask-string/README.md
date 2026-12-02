@@ -3,14 +3,14 @@
 Hide all but the last few characters of a string — for card numbers, account numbers, phone numbers, and tokens shown in UIs or logs.
 
 ```java
-import io.github.xmori.maskstring.MaskString;
+import io.github.morimelon.maskstring.MaskString;
 
 MaskString.of("4111111111111111", 4, '*'); // "************1111"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:mask-string:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:mask-string:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>mask-string</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:mask-string:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:mask-string:1.1.0")`.
 
 ## Usage
 

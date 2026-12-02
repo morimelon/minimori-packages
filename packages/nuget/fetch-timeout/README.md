@@ -1,9 +1,9 @@
-# XMori.FetchTimeout
+# Morimelon.FetchTimeout
 
 Give one HTTP GET request its own deadline, without changing the `Timeout` of a shared `HttpClient`.
 
 ```csharp
-using XMori.FetchTimeout;
+using Morimelon.FetchTimeout;
 
 using var response = await TimedFetch.GetAsync(client, new Uri("https://example.com/health"), TimeSpan.FromSeconds(2));
 ```
@@ -16,7 +16,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.FetchTimeout --version 1.1.0
+dotnet add package Morimelon.FetchTimeout --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

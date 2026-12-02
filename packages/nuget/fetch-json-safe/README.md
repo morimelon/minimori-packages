@@ -1,9 +1,9 @@
-# XMori.FetchJsonSafe
+# Morimelon.FetchJsonSafe
 
 Send a JSON GET request and get a result object back instead of exceptions: success with typed data, or failure with the status and a message.
 
 ```csharp
-using XMori.FetchJsonSafe;
+using Morimelon.FetchJsonSafe;
 
 var result = await JsonFetch.GetAsync<User>(client, new Uri("https://api.example.com/users/7"));
 if (result.Success) Console.WriteLine(result.Data!.Name);
@@ -18,7 +18,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package XMori.FetchJsonSafe --version 1.1.0
+dotnet add package Morimelon.FetchJsonSafe --version 1.1.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.

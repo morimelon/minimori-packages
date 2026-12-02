@@ -3,14 +3,14 @@
 Generate short, cryptographically random IDs that are easy to read aloud and type: invite codes, order references, and support ticket numbers.
 
 ```java
-import io.github.xmori.randomidlite.RandomIdLite;
+import io.github.morimelon.randomidlite.RandomIdLite;
 
 String code = RandomIdLite.generate(8); // for example "K7XQ2M9D"
 ```
 
 ## Install
 
-Maven coordinates: `io.github.xmori:random-id-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:random-id-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -24,7 +24,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
 
 <dependencies>
   <dependency>
-    <groupId>io.github.xmori</groupId>
+    <groupId>io.github.morimelon</groupId>
     <artifactId>random-id-lite</artifactId>
     <version>1.1.0</version>
   </dependency>
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.xmori:random-id-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:random-id-lite:1.1.0")`.
 
 ## Choosing a length
 

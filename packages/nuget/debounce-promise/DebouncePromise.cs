@@ -1,4 +1,4 @@
-namespace XMori.DebouncePromise;
+namespace Morimelon.DebouncePromise;
 /// <summary>Runs an async action once after calls stop arriving for a quiet period, and gives every caller in that burst the same result.</summary>
 /// <typeparam name="TArg">Argument type passed to the action.</typeparam>
 /// <typeparam name="TResult">Result type of the action.</typeparam>

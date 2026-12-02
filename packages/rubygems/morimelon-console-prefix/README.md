@@ -3,9 +3,9 @@
 Write log lines prefixed with a UTC timestamp and a namespace, safely from multiple threads.
 
 ```ruby
-require 'x_mori/console_prefix'
+require 'morimelon/console_prefix'
 
-log = XMori::ConsolePrefix.new('worker')
+log = Morimelon::ConsolePrefix.new('worker')
 log.log('job started')
 # [2026-01-15T09:30:00Z] [worker] job started
 ```
@@ -32,12 +32,12 @@ bundle install
 ## Usage
 
 ```ruby
-errors = XMori::ConsolePrefix.new('billing', io: $stderr)
+errors = Morimelon::ConsolePrefix.new('billing', io: $stderr)
 errors.log("charge failed: #{error.message}")
 
 # Log to a file
 File.open('app.log', 'a') do |file|
-  XMori::ConsolePrefix.new('import', io: file).log('done')
+  Morimelon::ConsolePrefix.new('import', io: file).log('done')
 end
 ```
 
@@ -45,13 +45,13 @@ Inject a clock for predictable output in tests:
 
 ```ruby
 io = StringIO.new
-log = XMori::ConsolePrefix.new('test', io: io, clock: -> { Time.utc(2026, 1, 1) })
+log = Morimelon::ConsolePrefix.new('test', io: io, clock: -> { Time.utc(2026, 1, 1) })
 log.log('hello') # => "[2026-01-01T00:00:00Z] [test] hello"
 ```
 
 ## API
 
-### `XMori::ConsolePrefix.new(namespace, io: $stdout, clock: -> { Time.now.utc })`
+### `Morimelon::ConsolePrefix.new(namespace, io: $stdout, clock: -> { Time.now.utc })`
 
 | Argument | Description |
 | --- | --- |

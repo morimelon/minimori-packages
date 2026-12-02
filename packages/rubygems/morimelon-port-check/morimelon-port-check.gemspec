@@ -11,5 +11,5 @@ Gem::Specification.new do |spec|
   spec.require_paths = ['lib']
   spec.metadata = { 'github_repo' => 'ssh://github.com/morimelon/minimori-packages', 'documentation_uri' => 'https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-port-check#readme', 'source_uri' => 'https://github.com/morimelon/minimori-packages/tree/main/packages/rubygems/morimelon-port-check' }
   spec.bindir = 'bin'
-  spec.executables = ['xmori-copy'] if spec.name == 'xmori-copy-to-clipboard-cli'
+  spec.executables = ['morimelon-copy'] if spec.name == 'morimelon-copy-to-clipboard-cli'
 end

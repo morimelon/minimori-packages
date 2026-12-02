@@ -1,4 +1,4 @@
-namespace XMori.AsyncQueueLite;
+namespace Morimelon.AsyncQueueLite;
 /// <summary>Limits how many asynchronous operations run at the same time.</summary>
 /// <remarks>
 /// Callers beyond the limit wait without blocking a thread. Waiting callers are not guaranteed to start in

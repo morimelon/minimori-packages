@@ -1,6 +1,6 @@
 using System.Net;
 using System.Net.Sockets;
-namespace XMori.IsPrivateIp;
+namespace Morimelon.IsPrivateIp;
 /// <summary>Classifies IP addresses as local or internal versus public.</summary>
 /// <example>
 /// <code>

@@ -1,4 +1,4 @@
-namespace XMori.FetchTimeout;
+namespace Morimelon.FetchTimeout;
 /// <summary>Adds a per-request deadline to HTTP GET requests without changing the shared client's timeout.</summary>
 /// <example>
 /// <code>
