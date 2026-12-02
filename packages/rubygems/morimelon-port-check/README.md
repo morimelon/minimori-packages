@@ -60,6 +60,10 @@ Tests ports `start`, `start + 1`, … and returns the first available one. At mo
 
 Raises `ArgumentError` when `start` is not an Integer from 1 through 65535 or `limit` is not a positive Integer.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-port-check` (previously `x-mori-port-check`), the require path is `morimelon/port_check` (previously `x_mori/port_check`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## License
 
 MIT

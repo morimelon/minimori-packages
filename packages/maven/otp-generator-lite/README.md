@@ -10,7 +10,7 @@ String code = OtpGeneratorLite.generate(secretBytes, Instant.now(), 6, 30); // f
 
 ## Install
 
-Maven coordinates: `io.github.morimelon:otp-generator-lite:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:otp-generator-lite:2.0.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -26,7 +26,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
   <dependency>
     <groupId>io.github.morimelon</groupId>
     <artifactId>otp-generator-lite</artifactId>
-    <version>1.1.0</version>
+    <version>2.0.0</version>
   </dependency>
 </dependencies>
 ```
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:otp-generator-lite:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:otp-generator-lite:2.0.0")`.
 
 ## Usage
 
@@ -92,6 +92,10 @@ The algorithm is HMAC-SHA1 over the step counter `floor(epochSeconds / stepSecon
 Throws `IllegalArgumentException` when `secret` is `null` or empty, `time` is `null`, `digits` is outside 6 through 9, or `stepSeconds` is less than 1. Throws `IllegalStateException` if the JVM has no HmacSHA1 provider (standard JVMs always include one).
 
 The class is stateless and thread-safe.
+
+## Changes in 2.0.0
+
+- **Breaking:** the groupId and Java package are now `io.github.morimelon` (previously `io.github.xmori`), and the package is published from `https://maven.pkg.github.com/morimelon/minimori-packages`. Update your dependency coordinates, repository URL and imports. The API is unchanged.
 
 ## Changes in 1.1.0
 

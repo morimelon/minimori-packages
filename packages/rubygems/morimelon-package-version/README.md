@@ -60,6 +60,10 @@ Raises:
 - `ArgumentError` when `name` is not a non-empty `String`.
 - `Gem::MissingSpecError`, a subclass of `Gem::LoadError`, when the gem is not installed.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-package-version` (previously `x-mori-package-version`), the require path is `morimelon/package_version` (previously `x_mori/package_version`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## Changes in 1.1.0
 
 - A non-`String` name, such as a Symbol, raises `ArgumentError` instead of `NoMethodError`.

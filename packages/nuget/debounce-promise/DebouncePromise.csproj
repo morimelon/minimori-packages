@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <PackageId>Morimelon.DebouncePromise</PackageId><Version>1.1.0</Version>
+    <PackageId>Morimelon.DebouncePromise</PackageId><Version>2.0.0</Version>
     <Description>Debounce async work while sharing the final result with waiting callers.</Description><Authors>morimelon</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageProjectUrl>https://github.com/morimelon/minimori-packages/tree/main/packages/nuget/debounce-promise</PackageProjectUrl><RepositoryUrl>https://github.com/morimelon/minimori-packages</RepositoryUrl><RepositoryType>git</RepositoryType>

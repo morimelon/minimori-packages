@@ -47,6 +47,10 @@ Throws `TypeError` when `object` is `null` or not an object, or `keys` is not an
 - The copy is shallow: nested objects are shared with the source.
 - The result has a null prototype, so an own `__proto__` key (for example from `JSON.parse`) stays an ordinary property. Spread the result (`{ ...rest }`) if you need a normal object, for example before calling `hasOwnProperty` on it.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/object-omit` (previously `@x-mori/object-omit`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

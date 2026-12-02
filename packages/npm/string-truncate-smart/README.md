@@ -57,6 +57,10 @@ Throws:
 - If no such space exists, the text is cut at exactly `maxLength - suffix.length`.
 - A cut never splits a surrogate pair, so emoji and other characters outside the Basic Multilingual Plane are kept whole. The result may then be one character shorter than `maxLength`.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/string-truncate-smart` (previously `@x-mori/string-truncate-smart`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Truncation no longer splits surrogate pairs, which could leave a broken character before the suffix (for example with emoji).

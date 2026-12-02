@@ -60,6 +60,11 @@ A command that is not installed, cannot start, or exits with a failure status is
 
 Raises `RuntimeError` when no command succeeds.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-copy-to-clipboard-cli` (previously `xmori-copy-to-clipboard-cli`), the require path is `morimelon/copy_to_clipboard_cli` (previously `x_mori/copy_to_clipboard_cli`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+- **Breaking:** the command is now `morimelon-copy` (previously `xmori-copy`).
+
 ## Changes in 1.1.0
 
 - **Fixed:** the `morimelon-copy` executable failed with `LoadError` in 1.0.1 because it required a file that does not exist in this gem. It now loads the library and reports errors cleanly.

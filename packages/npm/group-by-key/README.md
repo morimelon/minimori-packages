@@ -60,6 +60,10 @@ Throws `TypeError` when `items` is not an array or `selector` is neither a strin
 - A missing property gives the key `undefined`.
 - Holes in sparse arrays are skipped.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/group-by-key` (previously `@x-mori/group-by-key`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Grouping does fewer `Map` lookups per item (one `get`, plus a `set` for each new key), which speeds up large inputs. Results are unchanged.

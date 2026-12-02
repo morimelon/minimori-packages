@@ -54,6 +54,10 @@ Returns `T[][]`: new arrays, each of exactly `size` items except possibly the la
 
 Throws `TypeError` when `items` is not an array or `size` is not a positive safe integer (`0`, `1.5`, and `NaN` are rejected).
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/array-chunk` (previously `@x-mori/array-chunk`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

@@ -10,7 +10,7 @@ String token = RandomStringSecure.generate(32, "abcdefghijklmnopqrstuvwxyzABCDEF
 
 ## Install
 
-Maven coordinates: `io.github.morimelon:random-string-secure:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:random-string-secure:2.0.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -26,7 +26,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
   <dependency>
     <groupId>io.github.morimelon</groupId>
     <artifactId>random-string-secure</artifactId>
-    <version>1.1.0</version>
+    <version>2.0.0</version>
   </dependency>
 </dependencies>
 ```
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:random-string-secure:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:random-string-secure:2.0.0")`.
 
 ## Usage
 
@@ -74,6 +74,10 @@ Returns a string of `length` characters, each chosen independently and uniformly
 Throws `IllegalArgumentException` when `length` is outside 1 through 1024, or `alphabet` is `null` or has fewer than two distinct characters.
 
 The class is thread-safe.
+
+## Changes in 2.0.0
+
+- **Breaking:** the groupId and Java package are now `io.github.morimelon` (previously `io.github.xmori`), and the package is published from `https://maven.pkg.github.com/morimelon/minimori-packages`. Update your dependency coordinates, repository URL and imports. The API is unchanged.
 
 ## License
 

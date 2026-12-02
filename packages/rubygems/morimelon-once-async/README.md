@@ -53,6 +53,10 @@ Creates the one-time computation. The block does not run until `#call`. Raises `
 
 Returns the result of the first successful run, running the block first if needed. Re-raises whatever the block raised, for the caller whose run failed.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-once-async` (previously `x-mori-once-async`), the require path is `morimelon/once_async` (previously `x_mori/once_async`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## Changes in 1.1.0
 
 - The block is released after it succeeds, so objects it captured can be garbage-collected.

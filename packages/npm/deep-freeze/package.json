@@ -1,6 +1,6 @@
 {
   "name": "@morimelon/deep-freeze",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Freeze nested arrays and plain objects, including cycles.",
   "type": "module",
   "exports": {

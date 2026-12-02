@@ -64,6 +64,10 @@ Keys are converted with `to_s` and matched anywhere, ignoring case, so `password
 
 Redaction is pattern-based, so treat it as a safety net, not a guarantee. Secrets under unexpected keys (such as `pin` or `ssn`), inside free text other than Bearer tokens, or inside custom objects are not detected. Avoid logging sensitive payloads in the first place where you can.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-redact-secrets` (previously `x-mori-redact-secrets`), the require path is `morimelon/redact_secrets` (previously `x_mori/redact_secrets`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## Changes in 1.1.0
 
 - Cycle detection uses an identity hash instead of `object_id` keys, and the Bearer pattern is compiled once.

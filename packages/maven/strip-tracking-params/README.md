@@ -11,7 +11,7 @@ StripTrackingParams.strip("https://example.com/post?id=7&utm_source=news&fbclid=
 
 ## Install
 
-Maven coordinates: `io.github.morimelon:strip-tracking-params:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:strip-tracking-params:2.0.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -27,7 +27,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
   <dependency>
     <groupId>io.github.morimelon</groupId>
     <artifactId>strip-tracking-params</artifactId>
-    <version>1.1.0</version>
+    <version>2.0.0</version>
   </dependency>
 </dependencies>
 ```
@@ -46,7 +46,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:strip-tracking-params:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:strip-tracking-params:2.0.0")`.
 
 ## Usage
 
@@ -70,6 +70,10 @@ Everything else is left exactly as given: other parameters keep their order and 
 Throws `IllegalArgumentException` when `input` is `null`, is not a valid URI, or is not absolute with a host.
 
 The class is stateless and thread-safe.
+
+## Changes in 2.0.0
+
+- **Breaking:** the groupId and Java package are now `io.github.morimelon` (previously `io.github.xmori`), and the package is published from `https://maven.pkg.github.com/morimelon/minimori-packages`. Update your dependency coordinates, repository URL and imports. The API is unchanged.
 
 ## Changes in 1.1.0
 

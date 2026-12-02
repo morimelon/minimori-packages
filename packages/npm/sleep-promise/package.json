@@ -1,6 +1,6 @@
 {
   "name": "@morimelon/sleep-promise",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Wait for a duration with optional abort support.",
   "type": "module",
   "exports": {

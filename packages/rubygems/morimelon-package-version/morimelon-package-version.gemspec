@@ -1,6 +1,6 @@
 Gem::Specification.new do |spec|
   spec.name = 'morimelon-package-version'
-  spec.version = '1.1.0'
+  spec.version = '2.0.0'
   spec.summary = 'Read an installed Ruby gem version.'
   spec.description = spec.summary + ' This gem targets Ruby 3.1 or newer and has no runtime dependencies.'
   spec.authors = ['morimelon']

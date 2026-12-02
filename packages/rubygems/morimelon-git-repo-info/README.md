@@ -58,6 +58,10 @@ Accepted forms, each with or without a trailing `.git` and a trailing `/`:
 
 Raises `ArgumentError` when `remote` is not a `String`, is not on `github.com` (GitHub Enterprise Server hosts are rejected), uses another scheme such as plain `http`, or does not have exactly an owner and a repository in its path.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-git-repo-info` (previously `x-mori-git-repo-info`), the require path is `morimelon/git_repo_info` (previously `x_mori/git_repo_info`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## Changes in 1.1.0
 
 - Regular expressions are compiled once as constants, and the host is compared without allocating a lowercase copy. Results are unchanged.

@@ -70,6 +70,10 @@ Throws `TypeError` when either argument is not a plain object (an object literal
 - Only own enumerable string keys are merged; symbol keys are ignored.
 - Inputs must not contain cycles.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/deep-merge-lite` (previously `@x-mori/deep-merge-lite`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Faster merging: each nested object is now copied once instead of being cloned again at every level where both sides overlap. Results are unchanged.

@@ -18,7 +18,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package Morimelon.IsPrivateIp --version 1.1.0
+dotnet add package Morimelon.IsPrivateIp --version 2.0.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.
@@ -59,6 +59,10 @@ if (addresses.Length == 0 || addresses.Any(address => IpClassifier.IsPrivate(add
 ```
 
 With `HttpClient`, the most robust approach is a `SocketsHttpHandler.ConnectCallback` that performs this check on the address actually being connected. Also consider blocking other special-purpose ranges your network uses.
+
+## Changes in 2.0.0
+
+- **Breaking:** the package ID and namespace are now `Morimelon.IsPrivateIp` (previously `XMori.IsPrivateIp`), and the package is published from `https://nuget.pkg.github.com/morimelon/index.json`. Install the new ID and update your `using` directives. The API is unchanged.
 
 ## Changes in 1.1.0
 

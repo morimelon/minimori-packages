@@ -48,6 +48,10 @@ Returns `Readonly<T>`. The type marks only the top level as readonly; nested obj
 - `Object.freeze` does not reach the internal contents of `Map`, `Set`, or `Date`, so `map.set()` still works on a frozen `Map`.
 - Accessor properties (getters) are read once while walking, and the returned value is frozen.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/deep-freeze` (previously `@x-mori/deep-freeze`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

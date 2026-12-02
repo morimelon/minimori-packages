@@ -61,6 +61,10 @@ Throws `TypeError` when `items` is not an array or `selector` is neither a strin
 - A missing property gives the key `undefined`, so all items without it collapse into one.
 - Holes in sparse arrays are skipped.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/array-unique-by` (previously `@x-mori/array-unique-by`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

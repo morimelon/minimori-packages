@@ -61,6 +61,10 @@ Returns `Promise<T>` that settles like `value` if it settles first, or rejects w
 
 Throws `RangeError` synchronously when `ms` is negative, not finite, or above `2147483647`.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/timeout-promise` (previously `@x-mori/timeout-promise`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Deadlines above 2147483647 ms now throw `RangeError`. Previously Node.js treated such a timer as 1 ms, so the promise timed out almost immediately.

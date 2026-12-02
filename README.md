@@ -6,10 +6,10 @@ Small, dependency-free developer utilities for four ecosystems, each published s
 
 | Registry | Packages | Runtime | Current version |
 | --- | ---: | --- | --- |
-| npm | 18 | Node.js 20+ | 1.1.0 |
-| Apache Maven | 18 | Java 17+ | 1.1.0 |
-| NuGet | 9 | .NET 8 | 1.1.0 |
-| RubyGems | 7 | Ruby 3.1+ | 1.1.0 |
+| npm | 18 | Node.js 20+ | 2.0.0 |
+| Apache Maven | 18 | Java 17+ | 2.0.0 |
+| NuGet | 9 | .NET 8 | 2.0.0 |
+| RubyGems | 7 | Ruby 3.1+ | 2.0.0 |
 
 ## Package index
 
@@ -92,8 +92,8 @@ GitHub Packages requires authentication to install packages, including public on
 | Registry | Configure once | Then install |
 | --- | --- | --- |
 | npm | `.npmrc`: `@morimelon:registry=https://npm.pkg.github.com` and `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` | `npm install @morimelon/env-required` |
-| Maven | Repository `https://maven.pkg.github.com/morimelon/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.morimelon:initials-from-name:1.1.0` |
-| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/morimelon/index.json --name github-morimelon --username USER --password TOKEN` | `dotnet add package Morimelon.IsPrivateIp --version 1.1.0` |
+| Maven | Repository `https://maven.pkg.github.com/morimelon/minimori-packages` in `pom.xml`, credentials in `~/.m2/settings.xml` | `io.github.morimelon:initials-from-name:2.0.0` |
+| NuGet | `dotnet nuget add source https://nuget.pkg.github.com/morimelon/index.json --name github-morimelon --username USER --password TOKEN` | `dotnet add package Morimelon.IsPrivateIp --version 2.0.0` |
 | RubyGems | `bundle config set --global https://rubygems.pkg.github.com/morimelon USER:TOKEN` | `source 'https://rubygems.pkg.github.com/morimelon' do gem 'morimelon-port-check' end` |
 
 GitHub's registry guides: [npm](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry), [Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry), [NuGet](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry), [RubyGems](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry).

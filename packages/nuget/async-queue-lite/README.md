@@ -17,7 +17,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package Morimelon.AsyncQueueLite --version 1.1.0
+dotnet add package Morimelon.AsyncQueueLite --version 2.0.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.
@@ -49,6 +49,10 @@ Waits for a free slot without blocking a thread, runs `action`, and frees the sl
 Releases the underlying `SemaphoreSlim` **immediately**. It does not wait for queued or running operations: await their tasks before disposing. An operation still running at that moment throws `ObjectDisposedException` when it tries to free its slot.
 
 One instance is safe to share between threads.
+
+## Changes in 2.0.0
+
+- **Breaking:** the package ID and namespace are now `Morimelon.AsyncQueueLite` (previously `XMori.AsyncQueueLite`), and the package is published from `https://nuget.pkg.github.com/morimelon/index.json`. Install the new ID and update your `using` directives. The API is unchanged.
 
 ## Changes in 1.1.0
 

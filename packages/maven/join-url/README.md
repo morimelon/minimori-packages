@@ -10,7 +10,7 @@ JoinUrl.join("https://api.example.com/v1/", "/users/", "42"); // "https://api.ex
 
 ## Install
 
-Maven coordinates: `io.github.morimelon:join-url:1.1.0`. Requires Java 17 or newer; no runtime dependencies.
+Maven coordinates: `io.github.morimelon:join-url:2.0.0`. Requires Java 17 or newer; no runtime dependencies.
 
 The package is published to GitHub Packages. Add the repository and dependency to `pom.xml`:
 
@@ -26,7 +26,7 @@ The package is published to GitHub Packages. Add the repository and dependency t
   <dependency>
     <groupId>io.github.morimelon</groupId>
     <artifactId>join-url</artifactId>
-    <version>1.1.0</version>
+    <version>2.0.0</version>
   </dependency>
 </dependencies>
 ```
@@ -45,7 +45,7 @@ GitHub Packages requires authentication, even for public packages. Put a token w
 </settings>
 ```
 
-For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:join-url:1.1.0")`.
+For Gradle, add `maven("https://maven.pkg.github.com/morimelon/minimori-packages")` with the same credentials, then `implementation("io.github.morimelon:join-url:2.0.0")`.
 
 ## Usage
 
@@ -80,6 +80,10 @@ Behavior:
 Throws `IllegalArgumentException` when `base` is `null`, blank, relative, invalid, or contains user information; when `segments` or any segment is `null`; or when the joined result is not a valid URI (for example, a segment contains a space).
 
 The class is stateless and thread-safe.
+
+## Changes in 2.0.0
+
+- **Breaking:** the groupId and Java package are now `io.github.morimelon` (previously `io.github.xmori`), and the package is published from `https://maven.pkg.github.com/morimelon/minimori-packages`. Update your dependency coordinates, repository URL and imports. The API is unchanged.
 
 ## Changes in 1.1.0
 

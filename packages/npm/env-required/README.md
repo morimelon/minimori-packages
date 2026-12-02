@@ -62,6 +62,10 @@ Throws:
 
 Only own properties of `source` are read, so names such as `toString` are never taken from the prototype.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/env-required` (previously `@x-mori/env-required`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - A key present in `source` with the value `undefined` now counts as missing, and the TypeScript return type is `Record<Name, string>`.

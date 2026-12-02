@@ -64,6 +64,10 @@ Throws `TypeError` when `path` is not a string or array, or contains an empty se
 - Array indexes and own properties of primitives work: `safeGet('abc', 'length')` is `3`.
 - Getters on the path are called.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/safe-get` (previously `@x-mori/safe-get`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

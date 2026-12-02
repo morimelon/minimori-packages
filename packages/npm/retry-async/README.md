@@ -67,6 +67,10 @@ Returns a promise for the first successful result. `operation` can return a valu
 
 Rejects with the **last** error thrown by `operation`, unchanged, once all attempts fail. Rejects with `TypeError` when `operation` is not a function or an option is invalid.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/retry-async` (previously `@x-mori/retry-async`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - A wait above 2147483647 ms is now capped at that value. Previously, Node.js treated such a timer as 1 ms, so a very large delay retried almost immediately. Large backoff sequences no longer throw `RangeError('retry delay overflow')`.

@@ -65,6 +65,10 @@ Returns one of:
 
 It never throws. Always check `error`, not `data`: the valid JSON text `null` gives `{ data: null, error: null }`.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/safe-json-parse` (previously `@x-mori/safe-json-parse`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

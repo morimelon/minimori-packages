@@ -67,6 +67,10 @@ Writes `[timestamp] [namespace] message` followed by a newline, and returns the 
 - The message is converted with `to_s`. A message containing newlines is written as-is, so only its first line carries the prefix.
 - Each line is written while holding a mutex, so lines from different threads never interleave. One instance can be shared between threads.
 
+## Changes in 2.0.0
+
+- **Breaking:** the gem is now `morimelon-console-prefix` (previously `x-mori-console-prefix`), the require path is `morimelon/console_prefix` (previously `x_mori/console_prefix`), and the module is `Morimelon` (previously `XMori`). The API is otherwise unchanged.
+
 ## Changes in 1.1.0
 
 - The `] [namespace] ` part of the prefix is built once per logger instead of on every line.

@@ -59,6 +59,10 @@ Throws `TypeError` when `object` is `null`, an array, or not an object.
 - Only the top level is filtered. Nested objects and arrays are kept as they are and shared with the input.
 - Only own enumerable string keys are copied.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/remove-empty-values` (previously `@x-mori/remove-empty-values`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

@@ -1,6 +1,6 @@
 {
   "name": "@morimelon/remove-empty-values",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Remove null, undefined, and optional empty strings.",
   "type": "module",
   "exports": {

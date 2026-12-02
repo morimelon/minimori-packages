@@ -58,6 +58,10 @@ Throws `TypeError` when `text` is not a string.
 
 Letters that do not decompose to ASCII, such as `ß`, `ø`, and `ł`, are treated like punctuation rather than transliterated. Use a transliteration library first if you need those.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/slugify-lite` (previously `@x-mori/slugify-lite`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

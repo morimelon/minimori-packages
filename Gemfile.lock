@@ -1,37 +1,37 @@
 PATH
   remote: packages/rubygems/morimelon-console-prefix
   specs:
-    morimelon-console-prefix (1.1.0)
+    morimelon-console-prefix (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-git-repo-info
   specs:
-    morimelon-git-repo-info (1.1.0)
+    morimelon-git-repo-info (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-once-async
   specs:
-    morimelon-once-async (1.1.0)
+    morimelon-once-async (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-package-version
   specs:
-    morimelon-package-version (1.1.0)
+    morimelon-package-version (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-port-check
   specs:
-    morimelon-port-check (1.1.0)
+    morimelon-port-check (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-redact-secrets
   specs:
-    morimelon-redact-secrets (1.1.0)
+    morimelon-redact-secrets (2.0.0)
 
 PATH
   remote: packages/rubygems/morimelon-copy-to-clipboard-cli
   specs:
-    morimelon-copy-to-clipboard-cli (1.1.0)
+    morimelon-copy-to-clipboard-cli (2.0.0)
 
 GEM
   remote: https://rubygems.org/

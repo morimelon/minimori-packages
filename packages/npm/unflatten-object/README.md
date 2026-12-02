@@ -60,6 +60,10 @@ Throws `TypeError`, and returns nothing, when:
 - Values are placed as-is. An object supplied as a value is never merged into or changed, even when another path would need to extend it; that case is a conflict error.
 - Numeric segments create object keys, not arrays: `{ 'list.0': 'x' }` gives `{ list: { 0: 'x' } }`.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/unflatten-object` (previously `@x-mori/unflatten-object`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

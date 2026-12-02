@@ -65,6 +65,10 @@ Returns `Promise<void>`, which resolves after the delay.
 
 Throws `RangeError` synchronously when `ms` is negative, not finite, or above `2147483647`.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/sleep-promise` (previously `@x-mori/sleep-promise`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Delays above 2147483647 ms now throw `RangeError`. Previously Node.js treated such a timer as 1 ms, so a very long sleep ended almost immediately.

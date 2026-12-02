@@ -57,6 +57,10 @@ Throws `TypeError` when `object` is `null` or not an object, or `keys` is not an
 - The copy is shallow: nested objects are shared with the source.
 - The result has a null prototype, so picking `__proto__` from parsed JSON creates an ordinary property and cannot change any prototype. Spread the result (`{ ...picked }`) if you need a normal object.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/object-pick` (previously `@x-mori/object-pick`). Install the new name and update your imports. The API is unchanged.
+
 ## Changes in 1.1.0
 
 - Non-enumerable properties are no longer copied, matching the documented behavior. Previously any own property was copied.

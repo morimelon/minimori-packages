@@ -51,6 +51,10 @@ Throws `TypeError` when `object` is not a plain object, or when any key at any d
 - Only own enumerable string keys are included.
 - Inputs must not contain cycles.
 
+## Changes in 2.0.0
+
+- **Breaking:** the package is now published as `@morimelon/flatten-object` (previously `@x-mori/flatten-object`). Install the new name and update your imports. The API is unchanged.
+
 ## License
 
 MIT

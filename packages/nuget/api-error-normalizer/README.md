@@ -20,7 +20,7 @@ The package is published to GitHub Packages, which requires authentication even 
 
 ```sh
 dotnet nuget add source "https://nuget.pkg.github.com/morimelon/index.json" --name github-morimelon --username YOUR_GITHUB_USERNAME --password YOUR_TOKEN
-dotnet add package Morimelon.ApiErrorNormalizer --version 1.1.0
+dotnet add package Morimelon.ApiErrorNormalizer --version 2.0.0
 ```
 
 On macOS and Linux, add `--store-password-in-clear-text` to the first command, or keep the token in an environment variable referenced from `nuget.config`.
@@ -58,6 +58,10 @@ if (!response.IsSuccessStatusCode) return ApiErrors.FromStatus(response.StatusCo
 The default message is `HTTP {code}`.
 
 Both methods are stateless and thread-safe.
+
+## Changes in 2.0.0
+
+- **Breaking:** the package ID and namespace are now `Morimelon.ApiErrorNormalizer` (previously `XMori.ApiErrorNormalizer`), and the package is published from `https://nuget.pkg.github.com/morimelon/index.json`. Install the new ID and update your `using` directives. The API is unchanged.
 
 ## License
 

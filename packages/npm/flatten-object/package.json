@@ -1,6 +1,6 @@
 {
   "name": "@morimelon/flatten-object",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Flatten nested plain objects into dot paths.",
   "type": "module",
   "exports": {
